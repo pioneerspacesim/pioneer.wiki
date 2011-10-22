@@ -11,11 +11,11 @@ Here are some notes on using [Blender](http://www.blender.org) to produce Pionee
 
 Pioneer units are meters. You can keep Blender's unit display at "None", but if you switch to "Metric", remember to keep the scale at 1.
 
-![Blender's unit configuration](images/Units.png)
+[[/images/Units.png|alt=Blender's unit configuration]]
 
 Blender's Coordinates are as follows: X is right, Y is forward and Z is up. This is a bit different from Pioneer where X is right, Y is up and Z is backwards. You can model in default coordinates as it is possible to change the axes when exporting.
 
-![Coordinates](images/Coords.png)
+[[/images/Coords.png|alt=Coordinates]]
 
 === Levels of detail ===
 
@@ -23,7 +23,7 @@ It is important to supply LODs for your model.
 
 Pioneer supports four levels of detail, where LOD4 is the most detailed. LOD1 is also used as the **collision mesh**, so it should be as simple as possible but encompass the whole model.
 
-![Level of Detail](Lod.png)
+[[/images/Lod.png|alt=Level of Detail]]
 
 Here we have LOD1 overlapping LOD2.
 
@@ -31,7 +31,7 @@ Here we have LOD1 overlapping LOD2.
 
 You can only have one material and texture per mesh. If you need multiple materials, you need to split your model into smaller parts and export them separately.
 
-![Separating the cockpit](Cockpit.png)
+[[/images/Cockpit.png|alt=Separating the cockpit]]
 
 Here we separate the cockpit area and export it as a new .obj so it can be given a shiny material.
 
@@ -39,7 +39,7 @@ Here we separate the cockpit area and export it as a new .obj so it can be given
 
 Select .obj file format when exporting and use the following settings (remember to save the preset).
 
-![.OBJ Export settings](images/Export-settings.png)
+[[/images/Export-settings.png|alt=.OBJ Export settings]]
 
 If you don't export normals, Pioneer will recalculate them and smoothing information will be lost.
 
