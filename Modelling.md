@@ -1,5 +1,3 @@
-Putting 3D Models into Pioneer
-
 ## Making 3d models
 
 All Pioneer models are defined in Lua scripts under `data/models/`. You can build models using scripting commands by defining primitives, individual triangles etc., or you can import [Wavefront OBJ files](https://secure.wikimedia.org/wikipedia/en/wiki/Wavefront_.obj_file).
