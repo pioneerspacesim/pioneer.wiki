@@ -298,7 +298,7 @@ Example:
 
 > b:height_map(file)
 
-Specifies a [[Planet_heightmaps|height map]] file to use for the planetary terrain. The planet terrain will be generated based on its composition attributes if this is not specified.
+Specifies a [[Planet heightmaps]] file to use for the planetary terrain. The planet terrain will be generated based on its composition attributes if this is not specified.
 
 * **file** (string): filename relative to the Pioneer `data` folder.
 * **returns**: the `CustomSBody` object (for call chaining)
