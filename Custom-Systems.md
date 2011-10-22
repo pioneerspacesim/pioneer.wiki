@@ -193,7 +193,7 @@ Example:
 
 > b:semi_major_axis(a)
 
-Sets the [http://en.wikipedia.org/wiki/Semi-major_axis semi-major axis] of the body's orbit.
+Sets the [semi-major axis](http://en.wikipedia.org/wiki/Semi-major_axis) of the body's orbit.
 
 This value is ignored for non-orbital bodies.
 
@@ -208,7 +208,7 @@ Example:
 
 > b:eccentricity(e)
 
-Sets the [http://en.wikipedia.org/wiki/Orbital_eccentricity eccentricity] of the body's orbit.
+Sets the [eccentricity](http://en.wikipedia.org/wiki/Orbital_eccentricity) of the body's orbit.
 
 This value is ignored for non-orbital bodies.
 
@@ -223,7 +223,7 @@ Example:
 
 > b:inclination(i)
 
-Sets the [http://en.wikipedia.org/wiki/Inclination inclination] of the body's orbit.
+Sets the [inclination](http://en.wikipedia.org/wiki/Inclination) of the body's orbit.
 
 This value is ignored for non-orbital bodies.
 
@@ -268,7 +268,7 @@ Example:
 
 > b:rotation_period(p)
 
-Sets the body's [http://en.wikipedia.org/wiki/Rotation_period rotation period].
+Sets the body's [rotation period](http://en.wikipedia.org/wiki/Rotation_period).
 
 This value is ignored for non-orbital bodies.
 
@@ -283,7 +283,7 @@ Example:
 
 > b:axial_tilt(t)
 
-Set's the body's [http://en.wikipedia.org/wiki/Axial_tilt axial tilt].
+Set's the body's [axial tilt](http://en.wikipedia.org/wiki/Axial_tilt).
 
 This value is ignored for non-orbital bodies.
 
@@ -298,7 +298,7 @@ Example:
 
 > b:height_map(file)
 
-Specifies a [[Planet heightmaps]] file to use for the planetary terrain. The planet terrain will be generated based on its composition attributes if this is not specified.
+Specifies a [[heightmap|Planet heightmaps]] file to use for the planetary terrain. The planet terrain will be generated based on its composition attributes if this is not specified.
 
 * **file** (string): filename relative to the Pioneer `data` folder.
 * **returns**: the `CustomSBody` object (for call chaining)
