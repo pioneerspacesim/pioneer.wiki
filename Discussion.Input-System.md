@@ -1,8 +1,6 @@
-[[piratepad link]()]
+[[piratepad link](http://piratepad.net/nW3HjJQtGt)]
 
 # Pad archive as of 26 Oct 00:56 UTC
-
-
 
 Requirements:
 * Support button and key-remapping
