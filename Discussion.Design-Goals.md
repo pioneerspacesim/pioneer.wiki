@@ -1,6 +1,6 @@
 [[piratepad link](http://piratepad.net/2vawfs5c1l)]
 
-# Pad Archive as of 26 Oct 00:50 UTC
+# Pad Archive as of 26 Oct 2011 00:50 UTC
 
 History and Current state of dev
 (this section serves as a faq, for newcomers) may as well complete it too..
