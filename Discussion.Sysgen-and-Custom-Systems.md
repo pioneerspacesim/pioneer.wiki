@@ -1,8 +1,6 @@
 [[piratepad link](http://piratepad.net/PoS3jdjgYd)]
 
-# Pad archive as of Oct 26 00:59 UTC
-
-
+# Pad archive as of Oct 26 2011 00:59 UTC
 
 We require each SBody to have a unique ID of some sort. At the moment, this is SystemPath. SystemPath consists of <sector XYZ, system index, body index>.
 
