@@ -1,6 +1,6 @@
 ## Getting the Code
 
-Pioneer is managed using Git, and is stored over at [Github](http://github.com/). The [official repository](https://github.com/pioneerspacesim/pioneer) is the best one to get. To get it:
+Pioneer is managed using Git, and is stored here on [Github](http://github.com/). The [official repository](https://github.com/pioneerspacesim/pioneer) is the best one to get. To get it:
 
 `git clone git://github.com/pioneerspacesim/pioneer.git`
 
