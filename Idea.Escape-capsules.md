@@ -33,7 +33,7 @@ Without an insurance policy, the player is left flying an escape capsule around.
     * A ship of the type that the player was flying when the player bought the policy
     * A specified ship, regardless of whether the player has ever owned or flown that ship
     * Optionally, compensation for the value of contents in the hold
-    * Optionally, provision of temporary skeleton crew (see crew indenture, above).
+    * Optionally, provision of temporary skeleton crew (see [crew](Ideas.Crew) indenture).
 
 ### Escape capsules that don't contain the player
 
