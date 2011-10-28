@@ -1,4 +1,4 @@
-Escape capsules should deploy automatically, or on demand by the player.  Depending on the possibility of multiple ship ownership, the abandoned ship might still be retained as player property, and if there is an autopilot or pilot (see crew, above) on board the player could ask it to land.
+Escape capsules should deploy automatically, or on demand by the player.  Depending on the possibility of multiple ship ownership, the abandoned ship might still be retained as player property, and if there is an autopilot or pilot (see [crew](Idea.Crew)) on board the player could ask it to land.
 
 Some thoughts about escape capsules:
 
