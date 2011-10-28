@@ -7,7 +7,7 @@ Some thoughts about escape capsules:
 * A call for help could result in being scooped up for rescue by a friendly ship (GalCop or otherwise).  Player is scooped, then sees the view from the rescue ship as it autopilots to a base.  The player cannot interact with or control the rescue ship.
 
 
-### Escape capsule options
+## Escape capsule options
 
 There should be more than one brand of escape capsule available.  Here is an outline of some possible options:
 
@@ -16,7 +16,7 @@ There should be more than one brand of escape capsule available.  Here is an out
 * Explorer class escape capsule.  Fitted with a hyperdrive (perhaps class 0 or range-limited somehow) and the amount of fuel required to use it (probably one tonne).
 * Built-in escape capsule.  Whatever type it is, you can't fit another or remove this one.  It's an integral component of the ship.
 
-### Insurance policy
+## Insurance policy
 
 **This could be coded in Lua.**
 
@@ -35,6 +35,6 @@ Without an insurance policy, the player is left flying an escape capsule around.
     * Optionally, compensation for the value of contents in the hold
     * Optionally, provision of temporary skeleton crew (see [crew](Idea.Crew) indenture).
 
-### Escape capsules that don't contain the player
+## Escape capsules that don't contain the player
 
 A player should be able to scoop up an escape capsule.  On scooping, the player should choose whether to keep the occupant captive (becomes 1t slaves, as in Frontier) or to rescue the occupant.  A rescued pilot can be delivered to any spaceport, and on landing will thank the player.  There is a non-zero chance of compensation or faction reputation change.  An additional option is that the rescued party might join the crew, if there is space on board.
