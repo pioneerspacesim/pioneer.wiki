@@ -94,7 +94,7 @@ then in the main script, you would first get the translator function:
 
 	local t = Translate:GetTranslator()
 
-where ```t``` could be any other convenient name, in the event that you already have a variable named ```t```. Once you have your translator, you can simple use it to translate by giving it the key:
+where ```t``` could be any other convenient name, in the event that you already have a variable named ```t```. Once you have your translator, you can simply use it to translate by giving it the key:
 
 	UI.Message(t('Please, help me!'))
 
