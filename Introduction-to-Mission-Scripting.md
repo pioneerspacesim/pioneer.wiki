@@ -30,11 +30,11 @@ Here is a quick list of some of the more commonly used events:
 - ```onShipDestroyed``` is triggered whenever any ship is destroyed.
 - ```onShipDocked``` is triggered whenever any ship docks at a starport.
 
-There are many more. All are fully documented in the [Pioneer Codedoc](http://eatenbyagrue.org/f/pioneer/codedoc/). Of the five that I have listed, only ```onGameStart``` does not provide the function with any arguments.  The other four provide a reference to the ship in question, and the latter two each also provide an additional argument (a reference to the attacker, and the starport, respectively).
+There are many more. All are fully documented in the [Pioneer Codedoc](http://eatenbyagrue.org/f/pioneer/codedoc/). Of the five that I have listed, only ```onGameStart``` does not provide the function with any arguments. The other four provide a reference to the ship in question, and the latter two each also provide an additional argument (a reference to the attacker, and the starport, respectively).
 
 ### Writing a function for an event
 
-An event handling function does not have to return anything.  It will be passed any arguments specified in the documentation, which it can either deal with, or ignore.  It has access to any variables that are declared in the same file scope, including named functions and tables.
+An event handling function does not have to return anything. It will be passed any arguments specified in the documentation, which it can either deal with, or ignore. It has access to any variables that are declared in the same file scope, including named functions and tables.
 
 The following function sends a message to the player's ship console, welcoming them to Pioneer:
 
@@ -50,12 +50,12 @@ The next one expects a ship, and if that ship is the player, it greets them agai
 		end
 	end
 
-All that remains is to attach these functions to events.  The first, I'm going to attach to the ```onGameStart``` event, the second, I'm going to attach to ```onEnterSystem```:
+All that remains is to attach these functions to events. The first, I'm going to attach to the ```onGameStart``` event, the second, I'm going to attach to ```onEnterSystem```:
 
 	EventQueue.onGameStart:Connect(welcome)
 	EventQueue.onEnterSystem:Connect(greetShip)
 
-EventQueue is a global table containing all of the events, which themselves have methods to connect and disconnect functions as handlers.  ```Connect()``` sets the function up as an event handler, and ```Disconnect()``` is its (rarely required) counterpart.
+EventQueue is a global table containing all of the events, which themselves have methods to connect and disconnect functions as handlers. ```Connect()``` sets the function up as an event handler, and ```Disconnect()``` is its (rarely required) counterpart.
 
 It's actually common practice in Pioneer to name the function after the event:
 
@@ -64,3 +64,9 @@ It's actually common practice in Pioneer to name the function after the event:
 	end
 
 	EventQueue.onGameStart:Connect(onGameStart)
+
+## Interacting with the player: BBS forms
+
+The bulletin board system is currently the only place where real dialogue between a script and the player can take place. Bulletin can boards exist within any ```SpaceStation``` in the current system. They are created in a station the first time that a ship is either spawned, or lands, in that station. They continue to exist until the player leaves the system or quits the game. They are not saved in saved games, although a saved game contains information about which ones did exist.
+
+When a bulletin board is created, the ```onCreateBB``` event is triggered, and passes the ```SpaceStation``` body in which that bulletin board was created. There is an exception to this: The event is not triggered after loading a game for those bulletin boards which, having existed at the time of saving, are re-created.
