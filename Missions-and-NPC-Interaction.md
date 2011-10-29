@@ -15,7 +15,7 @@ on the current mission list. Traditionally, though, there has been no mechanism
 by which a character can be stored, and retrieved by a later mission, perhaps
 one that is not related at all.
 
-NPCs defined using the **Character** class retain their name, gender, physical
+NPCs defined using the ```Character``` class retain their name, gender, physical
 appearance and so forth. They can be used during the course of a mission
 script, and when they are no longer required they can be saved into a pool of
 reusable characters.
@@ -30,7 +30,7 @@ immediately become available for other missions to use.
 
 ### Creating characters
 
-Characters are created using the class constructor, **Character.new()**. This
+Characters are created using the class constructor, ```Character.new()```. This
 returns a character object, complete with a name, gender, face, inherited
 default values and inherited methods. Defaults can be specified by passing a
 table of values as a parameter.
@@ -39,15 +39,15 @@ table of values as a parameter.
 
 Of course, the whole point of persistent characters is that they are reusable.
 All reusable characters are stored in a global array, named
-**PersistentCharacters**. The **Character** class provides two methods for
+```PersistentCharacters```. The ```Character``` class provides two methods for
 searching for characters for use, as well as plenty of information to help a
 mission script decide between the various characters that might be on offer.
-The most useful of these is **available**, which is a simple boolean flag
+The most useful of these is ```available```, which is a simple boolean flag
 indicating that the character is not currently being used by another mission.
 
-The simplest method for finding characters is **Character.FindAvailable()**.
-This method returns an iterator function, suitable for use in a Lua **for**
-loop. It returns each character in PersistentCharacters where **available**
+The simplest method for finding characters is ```Character.FindAvailable()```.
+This method returns an iterator function, suitable for use in a Lua ```for```
+loop. It returns each character in PersistentCharacters where ```available```
 has been set to **true**. In this example, we look through all the available
 charcters, and find the first one whose navigation skill is above 50;
 otherwise, we create a new character with the desired attribute.
@@ -61,12 +61,12 @@ otherwise, we create a new character with the desired attribute.
     end
     SelectedPerson = SelectedPerson or Character.New({navigation=51})
 
-The other method is much more versatile. **Character.Find()** returns an
-iterator function, in the same way the **Character.FindAvailable()** does. By
+The other method is much more versatile. ```Character.Find()``` returns an
+iterator function, in the same way the ```Character.FindAvailable()``` does. By
 default it returns all persistent characters. What makes it so much more
 powerful, though, is that it can take a Lua function as a parameter.  That
-function must take a **Character** object as an argument, and must return a
-boolean value. It will be used by **Character.Find()** as the basis for
+function must take a ```Character``` object as an argument, and must return a
+boolean value. It will be used by ```Character.Find()``` as the basis for
 selection of characters. Using this method, the above example could be written
 like this:
 
@@ -82,9 +82,100 @@ like this:
     SelectedPerson = SelectedPerson or Character.New({navigation=51})
 
 Of course, Selector could be arbitrarily complex, and can be re-used as often
-as necessary.
+as necessary. Each character has details of the last time that a script
+finished using it, as well as the location where that event took place. These
+are stored in the ```lastSavedTime``` and ```lastSavedSystemPath``` attributes.
+These can come in very useful for selecting characters in a realistic fashion.
+
+### Using the character
+
+The first thing to do with a character is to mark it as unavailable, so that
+other Lua scripts won't choose to use it. The ```CheckOut()``` method will set
+the character's ```available``` flag to **false**.  In addition, it performs some
+checking, and returns a boolean value. If it returns **true**, it is indicating
+that the checkout operation was successful, and that another script hadn't
+checked the character out in the mean time. The first example above could be
+refined to take this into account:
+
+    local SelectedPerson
+    for PotentialPerson in Character.FindAvailable() do
+        if PotentialPerson.navigation > 50 and PotentialPerson:CheckOut() then
+            -- This character is ours now!
+            SelectedPerson = PotentialPerson
+            break
+        end
+    end
+    SelectedPerson = SelectedPerson or Character.New({navigation=51})
+
+### Releasing a character for other scripts to use
+
+Once a character has been finished with by a script, it can be returned (or
+added) to the pool of available characters using the ```Save()``` method.
+
+    SelectedPerson:Save()
+    SelectedPerson = nil -- Free up this variable; the character is safely stored
+
+```Save()``` checks the ```PersistentCharacters``` array for the presence of this
+character, and if it isn't there, it inserts the character into that array.
+It then sets ```available``` to **true**, and updates the ```lastSavedTime```
+and ```lastSavedSystemPath``` attributes.
+
+### De-persisting a character
+
+If a character is to be retired for any reason (perhaps unused characters need
+to be pruned, or one just suffered death at the hands of the plot) then it can
+be removed from the ```PersistentCharacters``` array using the ```UnSave()```
+method.
+
+    DeadPerson:UnSave()
+
+This removes the character, but does not destroy it.  It would be perfectly
+possible to re-insert the character with ```Save()```.  Of course, once all other
+references to the character have gone, the character is lost completely and
+will be destroyed by the Lua garbage collector.
 
 ## Using a Character object
+
+Each character has a number of attributes and skills.  By default there are four personality attributes and four crew skills attributes.  More can be added at any time by a script, simply by defining them on the fly.
+
+The default personality attributes are ```luck```, ```charisma```, ```notoriety``` and ```lawfulness```.
+
+### Personality attributes
+
+#### Luck
+
+The ```luck``` attribute should probably be the least used attribute of a
+character. It is used to test how fortunate a character is, in the absence of
+more appropriate attributes.
+
+#### Charisma
+
+The ```charisma``` attribute can be used to determine whether a character manages
+to win a contract, or reach a favourable agreement with another party. It
+reflects the character's confidence, body language and general likeableness.
+
+#### Notoriety
+
+The ```notoriety``` attribute reflects the manner in which a character's
+reputation precedes them. This could mean fame, or infamy, or just being known
+for having a good time. It could be combined with ```lawfulness```, for example;
+a notorious and unlawful character is very different from the notorious and
+lawful character who is probably trying to apprehend them.  Both are likely to
+be generally recognised, whereas the non-notorious and unlawful character who
+just picked somebody's pocket is not.
+
+#### Lawfulness
+
+The ```lawfulness``` attribute shows where a character stands regarding the law.
+It's not necessarily evidence of criminal behaviour, but whether a character
+is likely to uphold the law, or ignore it. A lawful character would be less
+likely to accept work as crew on a pirate ship.  An unlawful character would
+be less likely to take up an honest career when there are more profitable
+options.
+
+### Crew skills attributes
+
+#### Engineering
 
 These attributes are numeric, and are designed to be used in a similar way to
 the atrtibutes on a table-top role-playing game character sheet.
