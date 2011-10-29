@@ -69,4 +69,47 @@ It's actually common practice in Pioneer to name the function after the event:
 
 The bulletin board system is currently the only place where real dialogue between a script and the player can take place. Bulletin can boards exist within any ```SpaceStation``` in the current system. They are created in a station the first time that a ship is either spawned, or lands, in that station. They continue to exist until the player leaves the system or quits the game. They are not saved in saved games, although a saved game contains information about which ones did exist.
 
-When a bulletin board is created, the ```onCreateBB``` event is triggered, and passes the ```SpaceStation``` body in which that bulletin board was created. There is an exception to this: The event is not triggered after loading a game for those bulletin boards which, having existed at the time of saving, are re-created.
+When a bulletin board is created, the ```onCreateBB``` event is triggered, and passes the ```SpaceStation``` body in which that bulletin board was created. There is an exception to this: The event is not triggered after loading a game for those bulletin boards which, having existed at the time of saving, are re-created. The consequences of this will be covered later (see "surviving a reload").
+
+There are two components to any mission's entry on a bulletin board: The advert, and the form. The advert is the part that is displayed on the main bulletin board list, along with all the other entries. The form is the part that appears on screen when the player clicks the advert's button.
+
+### Internationalization
+
+It is important that scripters are familiar with the [[Translations]] library (scroll down to "Lua module translation"). A list of ```Translate:Add()``` calls are usually placed in a file named Languages.lua and kept in the same subdirectory as the script that needs them.
+
+This is by convention only; all translations are available to all scripts, and it would technically be perfectly possible to recycle the translated strings provided by another script. In order to keep the workload as simple as possible for translators, however, we do prefer the convention to be followed.
+
+The script itself makes use of translated strings by getting the translator function and using it to translate strings by token. So, if the Languages.lua file contained this:
+
+	Translate:Add({
+		English = {
+			['Please, help me!'] = 'Please, help me!',
+		},
+		Deutsch = {
+			['Please, help me!'] = 'Bitte, hilf mir!',
+		},
+	})
+
+then in the main script, you would first get the translator function:
+
+	local t = Translate:GetTranslator()
+
+where ```t``` could be any other convenient name, in the event that you already have a variable named ```t```. Once you have your translator, you can simple use it to translate by giving it the key:
+
+	UI.Message(t('Please, help me!'))
+
+This would put "*Please, help me!*" on the screens of English players, and "*Bitter, hilf mir!*" on the screens of German players.
+
+### The BBS advert
+
+Adverts are placed onto a BBS by calling the station's ```AddAdvert()``` method, once the bulletin board has been created. Depending on the nature of your script, you might want to always place one advert on every station (as seen with the Breakdowns & Servicing script), or you might want to place an arbitrary number of adverts on a given station (as seen with deliveries, or assassinations).
+
+The opportunities to add an advert are presented by two events. ```onCreateBB``` is the obvious one; there is also ```onUpdateBB```, which is called for all existing bulletin boards in the current system, approximately once every hour or two. The actual interval is not particularly predictable.
+
+### The BBS form
+
+### The player's mission list
+
+### Mision flavours
+
+## Surviving a reload
