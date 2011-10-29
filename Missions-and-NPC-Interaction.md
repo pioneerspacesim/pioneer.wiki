@@ -1,8 +1,6 @@
 *Note: This page is largely pending on inclusion of Characters.lua, which is
 currently experimental.*
 
-# Missions and NPC interaction
-
 Non-player characters can be defined and stored easily using the Character
 class. Character provides an object which represents a simple character sheet,
 along with a set of methods with which to operate on it.
