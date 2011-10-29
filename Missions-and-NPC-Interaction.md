@@ -73,7 +73,7 @@ like this:
     end
 
     local SelectedPerson
-    for PotentianPerson in Character.Find(Selector) do
+    for PotentialPerson in Character.Find(Selector) do
         SelectedPerson = PotentialPerson
         break
     end
