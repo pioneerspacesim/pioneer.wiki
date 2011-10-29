@@ -220,7 +220,9 @@ is permanently affected. A critical loss reduces the attribute by one, a
 critical success increases it by one. The chances of either happening are
 about 1%.
 
-So, the player wants to fire a crew member. The player has a long criminal record, so the potential crew member might not want to join the crew. To find out, we perform a test roll:
+So, imagine the player wants to hire a crew member. The player has a long
+criminal record, so the potential crew member might not want to join the crew.
+To find out, we perform a test roll:
 
     if PotentialCrewmember:TestRoll('lawfulness') then
         UI.Message('Sorry, I just don't feel comfortable joining your crew')
