@@ -24,11 +24,11 @@ All file-scoped imperative statements in all Lua files are executed at that time
 
 Here is a quick list of some of the more commonly used events:
 
-- **onGameStart** is triggered when the player clicks on a new game button in the main menu, or when the player loads a game.
-- **onEnterSystem** is triggered whenever any ship arrives in the current star system after a hyperspace journey.
-- **onLeaveSystem** is triggered whenever any ship leaves the current star system by hyperspacing.
-- **onShipDestroyed** is triggered whenever any ship is destroyed.
-- **onShipDocked** is triggered whenever any ship docks at a starport.
+- ```onGameStart``` is triggered when the player clicks on a new game button in the main menu, or when the player loads a game.
+- ```onEnterSystem``` is triggered whenever any ship arrives in the current star system after a hyperspace journey.
+- ```onLeaveSystem``` is triggered whenever any ship leaves the current star system by hyperspacing.
+- ```onShipDestroyed``` is triggered whenever any ship is destroyed.
+- ```onShipDocked``` is triggered whenever any ship docks at a starport.
 
 There are many more. All are fully documented in the [Pioneer Codedoc](http://eatenbyagrue.org/f/pioneer/codedoc/). Of the five that I have listed, only ```onGameStart``` does not provide the function with any arguments.  The other four provide a reference to the ship in question, and the latter two each also provide an additional argument (a reference to the attacker, and the starport, respectively).
 
@@ -50,7 +50,7 @@ The next one expects a ship, and if that ship is the player, it greets them agai
 		end
 	end
 
-All that remains is to attach these functions to events.  The first, I'm going to attach to the **onGameStart** event, the second, I'm going to attach to **onEnterSystem**:
+All that remains is to attach these functions to events.  The first, I'm going to attach to the ```onGameStart``` event, the second, I'm going to attach to ```onEnterSystem```:
 
 	EventQueue.onGameStart:Connect(welcome)
 	EventQueue.onEnterSystem:Connect(greetShip)
