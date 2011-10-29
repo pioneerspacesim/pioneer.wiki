@@ -257,5 +257,5 @@ Pioneer, but it does serve to illustrate that there are no limitations.
 
 It's trivial to use a character on a ```ChatForm``` in a BBS ad. The ```Character``` class can be passed directly to the ```ChatForm.SetFace``` method, placing the character's name, face and job title (if it is set) on the form.
 
-    ch = Character:New()
+    ch = Character.New()
     form:SetFace(ch)
