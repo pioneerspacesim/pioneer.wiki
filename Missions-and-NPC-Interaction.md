@@ -251,7 +251,7 @@ value. It can be done in the constructor, or afterwards:
     end
 
 Perhaps there isn't much requirement for juggling or sewing on board a ship in
-Pioneer, it does serve to illustrate that there are no limitations.
+Pioneer, but it does serve to illustrate that there are no limitations.
 
 ## ChatForm faces
 
