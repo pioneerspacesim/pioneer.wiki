@@ -38,13 +38,13 @@ An event handling function does not have to return anything. It will be passed a
 
 The following function sends a message to the player's ship console, welcoming them to Pioneer:
 
-	welcome = function ()
+	local welcome = function ()
 		UI.Message ('Welcome to Pioneer!')
 	end
 
 The next one expects a ship, and if that ship is the player, it greets them again:
 
-	greetShip = function (ship)
+	local greetShip = function (ship)
 		if ship:IsPlayer() then
 			UI.Message ('Hope you had an enjoyable hyperjump.')
 		end
@@ -59,7 +59,7 @@ EventQueue is a global table containing all of the events, which themselves have
 
 It's actually common practice in Pioneer to name the function after the event:
 
-	onGameStart = function ()
+	local onGameStart = function ()
 		UI.Message ('Welcome to Pioneer!')
 	end
 
