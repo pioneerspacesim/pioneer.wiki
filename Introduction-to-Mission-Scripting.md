@@ -281,6 +281,46 @@ end
 
 Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared.  The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from the player.
 
+Ain alternative format might be this:
+```lua
+local onChat = function (form, ref, option)
+	form:Clear()
+
+	local options = {
+		[0] = function ()
+			form:SetTitle("Favourite colour")
+			form:SetMessage("What's your favourite colour?")
+
+			form:AddOption("Red",       1)
+			form:AddOption("Green",     2)
+			form:AddOption("Yellow",    3)
+			form:AddOption("Blue",      4)
+			form:AddOption("Hang up.", -1)
+		end,
+		[1] = function ()
+			form:SetMessage("Ahh red, the colour of raspberries.")
+			form:AddOption("Hang up.", -1)
+		end,
+		[2] = function ()
+			form:SetMessage("Ahh green, the colour of trees.")
+			form:AddOption("Hang up.", -1)
+		end,
+		[3] = function ()
+			form:SetMessage("Ahh yellow, the colour of the sun.")
+			form:AddOption("Hang up.", -1)
+		end,
+		[4] = function ()
+			form:SetMessage("Ahh blue, the colour of the ocean.")
+			form:AddOption("Hang up.", -1)
+		end,
+		[5] = function ()
+			form:Close()
+		end
+	}
+	options[option]()
+end
+```
+
 ### The player's mission list
 
 ### Mision flavours
