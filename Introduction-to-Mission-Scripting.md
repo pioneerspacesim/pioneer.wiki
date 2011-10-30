@@ -112,6 +112,26 @@ The ```AddAdvert()``` method takes three arguments. The first is the text that w
 
 ```AddAdvert()``` returns a reference number, which can subsequently be used to remove the advert using ```RemoveAdvert()```.
 
+It's the job of the scripter to decide how many, if any, adverts to add to a bulletin board when ```onCreateBB``` is triggered, and whether to add or remove any when ```onUpdateBB``` is triggered. Tests could include the population of the system, the type of starport or the type of planet. In the future, tests will be able to include the government type of the system.
+
+One important thing to bear in mind is that the script cannot query a bulletin boad to find out what adverts already exist. Each script must carefully track each advert that it has created if it is to have any control over how long they remain, and to be able to re-create them after a reload.
+
+Here is an example of adding an advert. The effect of clicking the advert is simply to send a message to the player console with the name of the station. The advert is only added if the station is in space. There is no mission here, and I'm deliberately not using the ```Translate``` system; I am simply illustrating the mechanics of adding the advert.
+
+	local onCreateBB = function (station)
+
+		local sendStationName = function ()
+			UI.Message(station.label)
+		end
+
+		if station.type == 'STARPORT_ORBITAL' then
+			station:AddAdvert('Need the name of this station?',sendStationName)
+		end
+	end
+
+	EventQueue.onCreateBB:Connect(onCreateBB)
+
+
 ### The BBS form
 
 ### The player's mission list
