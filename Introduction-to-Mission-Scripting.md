@@ -139,6 +139,7 @@ Here is an example of adding an advert. The effect of clicking the advert is sim
 ```lua
 local onCreateBB = function (station)
 
+	-- This function can be in any scope that's visible when AddAdvert() is called
 	local sendStationName = function ()
 		UI.Message(station.label)
 	end
