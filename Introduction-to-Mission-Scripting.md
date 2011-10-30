@@ -77,7 +77,7 @@ There are two components to any mission's entry on a bulletin board: The advert,
 
 It is important that scripters are familiar with the [[Translations]] library (scroll down to "Lua module translation"). A list of ```Translate:Add()``` calls are usually placed in a file named Languages.lua and kept in the same subdirectory as the script that needs them.
 
-This is by convention only; all translations are available to all scripts, and it would technically be perfectly possible to recycle the translated strings provided by another script. In order to keep the workload as simple as possible for translators, however, we do prefer the convention to be followed.
+This is by convention only; all translations, regardless of filename, are available to all scripts, and it would technically be perfectly possible to recycle the translated strings provided by another script. In order to keep the workload as simple as possible for translators, however, we do prefer the convention to be followed.
 
 The script itself makes use of translated strings by getting the translator function and using it to translate strings by token. So, if the Languages.lua file contained this:
 
