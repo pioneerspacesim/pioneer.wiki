@@ -126,7 +126,7 @@ The opportunities to add an advert are presented by two events. ```onCreateBB```
 
 The ```AddAdvert()``` method takes three arguments. The first is the text that will appear on the advert. The second is the function that will be called when the player clicks the advert. The third is optional, and is a function that can be called when the advert is deleted for any reason.
 
-```AddAdvert()``` returns a reference number, which can subsequently be used to remove the advert using ```RemoveAdvert()```.
+ ```AddAdvert()``` returns a reference number, which can subsequently be used to remove the advert using ```RemoveAdvert()```.
 
 It's the job of the scripter to decide how many, if any, adverts to add to a bulletin board when ```onCreateBB``` is triggered, and whether to add or remove any when ```onUpdateBB``` is triggered. Tests could include the population of the system, the type of starport or the type of planet. In the future, tests will be able to include the government type of the system.
 
