@@ -165,6 +165,12 @@ Even though the only thing our function did was to send a message to the console
 
 *note: Information in this section is likely to become out of date after the libRocket interface is introduced*
 
+Once the player has clicked on an advert, they are presented with a form.  Each advert has only one form.  The content of the form is added by the script, and can be modified at any time.  It consists of a title, a face, a message and zero or more clickable options.
+
+The form itself is passed to the function specified in the ```SpaceStation.AddAdvert()``` method.  In the example above, that function would be ```sendStationName()```, which simply ignored any parameters sent to it.  This resulted in the form being blank.
+
+The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons, and ```Close()``` acts the same way as the "Go back" button.
+
 ### The player's mission list
 
 ### Mision flavours
