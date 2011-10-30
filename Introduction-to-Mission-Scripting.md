@@ -100,6 +100,8 @@ where ```t``` could be any other convenient name, in the event that you already 
 
 This would put "*Please, help me!*" on the screens of English players, and "*Bitter, hilf mir!*" on the screens of German players.
 
+The translator is fully documented in the codedoc.
+
 ### The BBS advert
 
 Adverts are placed onto a BBS by calling the station's ```AddAdvert()``` method, once the bulletin board has been created. Depending on the nature of your script, you might want to always place one advert on every station (as seen with the Breakdowns & Servicing script), or you might want to place an arbitrary number of adverts on a given station (as seen with deliveries, or assassinations).
