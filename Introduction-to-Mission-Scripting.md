@@ -323,7 +323,7 @@ end
 
 ### The player's mission list
 
-### Mision flavours
+### Mission flavours
 
 ### Maintaining immersion
 
