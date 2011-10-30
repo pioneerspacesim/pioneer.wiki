@@ -16,7 +16,9 @@ Any globally defined functions or variables defined in those scripts will be ava
 
 The Lua scripts are all executed at startup. If you were to add a single file named ```hello_world.lua``` to the **data/modules** directory containing the following:
 
-	print("Hello, World!")
+```lua
+print("Hello, World!")
+```
 
 you would literally see the words, "*Hello, World!*" appear in Pioneer's output (if running in a terminal) shortly before the main menu appeared. You would also see it in the Lua console, if you were to open it.
 
@@ -38,32 +40,40 @@ An event handling function does not have to return anything. It will be passed a
 
 The following function sends a message to the player's ship console, welcoming them to Pioneer:
 
-	local welcome = function ()
-		UI.Message ('Welcome to Pioneer!')
-	end
+```lua
+local welcome = function ()
+	UI.Message ('Welcome to Pioneer!')
+end
+```
 
 The next one expects a ship, and if that ship is the player, it greets them again:
 
-	local greetShip = function (ship)
-		if ship:IsPlayer() then
-			UI.Message ('Hope you had an enjoyable hyperjump.')
-		end
+```lua
+local greetShip = function (ship)
+	if ship:IsPlayer() then
+		UI.Message ('Hope you had an enjoyable hyperjump.')
 	end
+end
+```
 
 All that remains is to attach these functions to events. The first, I'm going to attach to the ```onGameStart``` event, the second, I'm going to attach to ```onEnterSystem```:
 
-	EventQueue.onGameStart:Connect(welcome)
-	EventQueue.onEnterSystem:Connect(greetShip)
+```lua
+EventQueue.onGameStart:Connect(welcome)
+EventQueue.onEnterSystem:Connect(greetShip)
+```
 
 EventQueue is a global table containing all of the events, which themselves have methods to connect and disconnect functions as handlers. ```Connect()``` sets the function up as an event handler, and ```Disconnect()``` is its (rarely required) counterpart.
 
 It's actually common practice in Pioneer to name the function after the event:
 
-	local onGameStart = function ()
-		UI.Message ('Welcome to Pioneer!')
-	end
+```lua
+local onGameStart = function ()
+	UI.Message ('Welcome to Pioneer!')
+end
 
-	EventQueue.onGameStart:Connect(onGameStart)
+EventQueue.onGameStart:Connect(onGameStart)
+```
 
 ## Interacting with the player: BBS forms
 
@@ -81,22 +91,28 @@ This is by convention only; all translations, regardless of filename, are availa
 
 The script itself makes use of translated strings by getting the translator function and using it to translate strings by token. So, if the Languages.lua file contained this:
 
-	Translate:Add({
-		English = {
-			['Please, help me!'] = 'Please, help me!',
-		},
-		Deutsch = {
-			['Please, help me!'] = 'Bitte, hilf mir!',
-		},
-	})
+```lua
+Translate:Add({
+	English = {
+		['Please, help me!'] = 'Please, help me!',
+	},
+	Deutsch = {
+		['Please, help me!'] = 'Bitte, hilf mir!',
+	},
+})
+```
 
 then in the main script, you would first get the translator function:
 
-	local t = Translate:GetTranslator()
+```lua
+local t = Translate:GetTranslator()
+```
 
 where ```t``` could be any other convenient name, in the event that you already have a variable named ```t```. Once you have your translator, you can simply use it to translate by giving it the key:
 
-	UI.Message(t('Please, help me!'))
+```lua
+UI.Message(t('Please, help me!'))
+```
 
 This would put "*Please, help me!*" on the screens of English players, and "*Bitter, hilf mir!*" on the screens of German players.
 
@@ -118,19 +134,20 @@ One important thing to bear in mind is that the script cannot query a bulletin b
 
 Here is an example of adding an advert. The effect of clicking the advert is simply to send a message to the player console with the name of the station. The advert is only added if the station is in space. There is no mission here, and I'm deliberately not using the ```Translate``` system; I am simply illustrating the mechanics of adding the advert.
 
-	local onCreateBB = function (station)
+```lua
+local onCreateBB = function (station)
 
-		local sendStationName = function ()
-			UI.Message(station.label)
-		end
-
-		if station.type == 'STARPORT_ORBITAL' then
-			station:AddAdvert('Need the name of this station?',sendStationName)
-		end
+	local sendStationName = function ()
+		UI.Message(station.label)
 	end
 
-	EventQueue.onCreateBB:Connect(onCreateBB)
+	if station.type == 'STARPORT_ORBITAL' then
+		station:AddAdvert('Need the name of this station?',sendStationName)
+	end
+end
 
+EventQueue.onCreateBB:Connect(onCreateBB)
+```
 
 ### The BBS form
 
