@@ -279,7 +279,7 @@ local onChat = function (form, ref, option)
 end
 ```
 
-Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared.  The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from teh player.
+Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared.  The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from the player.
 
 ### The player's mission list
 
