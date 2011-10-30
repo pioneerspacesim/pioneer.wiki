@@ -325,7 +325,59 @@ end
 
 Once the player has negotiated with your form, there might well be a mission in play. It could be a delivery, an assassination, a rush to tell somebody not to leave because so-and-so loves them... the possibilities are limited only by your creativity.
 
-The player needs a way to keep track of all the missions that they have agreed to undertake. Pioneer provides this through the player's mission screen, which they can access at any time using the F3 button.
+The player needs a way to keep track of all the missions that they have agreed to undertake. Pioneer provides this through the player's mission screen, which they can access at any time using the F3 button, and looking at the missions tab.
+
+The content of this screen is controlled by some methods on the ```Player``` object, which can always be found at ```Game.player```, and which inherits from ```Ship``` and ```Body```. Missions are added to the screen using the ```AddMission()``` method.  It takes a table of info, and returns an integer reference to that mission, which should be stored so that it can be updated or removed later.  So, it usually looks a little like ```ref = Game.player:AddMission(table_of_info)```.
+
+In practice, it might look more like this:
+```lua
+local mission_storage={}
+
+table.insert(mission_storage,Game.player:AddMission({
+    type = "Fetch beer",
+    client = "Bert Beerbreath",
+    due = Game.time + 600, -- ten minutes' time
+    reward = 10,
+    location = Game.player.frameBody.path, -- here, basically
+    status = 'ACTIVE'
+}))
+
+table.insert(mission_storage,Game.player:AddMission({
+    type = "Fetch curry",
+    client = "Curt Curryface",
+    due = Game.time + 900, -- fifteen minutes' time
+    reward = 5,
+    location = Game.player.frameBody.path,
+    status = 'ACTIVE'
+}))
+```
+
+This creates visible missions on the mission screen:
+
+
+These missions will remain exactly like that forever, unless a script explicitly makes changes. There is no automatic logic, and no automatic removal. Your script *must* keep track of them. In this example, I have the references in the mission_storage table.
+
+The ```UpdateMission()``` method allows a script to alter any detail. The status can be ```'ACTIVE'```,``` 'FAILED'``` or ```'COMPLETED'```. I'm going to change the status of the first mission to ```'COMPLETED'```.
+
+```lua
+Game.player:UpdateMission(mission_storage[1],{status='COMPLETED'})
+```
+
+The updated information can be a partial table. The unspecified members will remain unchanged:
+
+
+The ```GetMission()``` method allows a script to read data from a mission, if the script has the reference. It returns a table with that information. Here, I'm going to add ten minutes to the deadline of the second mission:
+
+```lua
+local due_date = Game.player:GetMission(mission_storage[2]).due
+Game.player:UpdateMission(mission_storage[2],{due = due_date + 600})
+```
+
+The ```RemoveMission()``` method allows a script to remove a mission. Here I remove the completed one:
+```lua
+Game.player:RemoveMission(mission_storage[1])
+table.remove(mission_storage,1)
+```
 
 ### Mission flavours
 
