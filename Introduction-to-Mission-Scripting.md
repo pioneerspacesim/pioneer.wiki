@@ -118,4 +118,8 @@ The ```AddAdvert()``` method takes three arguments. The first is the text that w
 
 ### Mision flavours
 
+### Maintaining immersion
+
+Fictionally, of course, this bulletin board is visible to any and all ships that dock at teh space station, not just the player. 
+
 ## Surviving a reload
