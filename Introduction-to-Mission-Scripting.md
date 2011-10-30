@@ -202,7 +202,7 @@ As before, an advert was created:
 Randomly, it has appeared at the top of the list.
 
 Clicking on the advert causes this to happen:
-![An empty form](images/scripting/interact.bbsad.4.png)
+![A populated form](images/scripting/interact.bbsad.4.png)
 
 Now we can see that ```populateForm``` was called, and it successfully filled the form with content.
 
