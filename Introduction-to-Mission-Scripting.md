@@ -313,7 +313,7 @@ local onChat = function (form, ref, option)
             form:SetMessage("Ahh blue, the colour of the ocean.")
             form:AddOption("Hang up.", -1)
         end,
-        [5] = function ()
+        [-1] = function ()
             form:Close()
         end
     }
@@ -322,6 +322,10 @@ end
 ```
 
 ### The player's mission list
+
+Once the player has negotiated with your form, there might well be a mission in play. It could be a delivery, an assassination, a rush to tell somebody not to leave because so-and-so loves them... the possibilities are limited only by your creativity.
+
+The player needs a way to keep track of all the missions that they have agreed to undertake. Pioneer provides this through the player's mission screen, which they can access at any time using the F3 button.
 
 ### Mission flavours
 
