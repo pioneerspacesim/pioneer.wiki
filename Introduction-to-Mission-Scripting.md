@@ -42,7 +42,7 @@ The following function sends a message to the player's ship console, welcoming t
 
 ```lua
 local welcome = function ()
-	UI.Message ('Welcome to Pioneer!')
+    UI.Message ('Welcome to Pioneer!')
 end
 ```
 
@@ -50,9 +50,9 @@ The next one expects a ship, and if that ship is the player, it greets them agai
 
 ```lua
 local greetShip = function (ship)
-	if ship:IsPlayer() then
-		UI.Message ('Hope you had an enjoyable hyperjump.')
-	end
+    if ship:IsPlayer() then
+        UI.Message ('Hope you had an enjoyable hyperjump.')
+    end
 end
 ```
 
@@ -69,7 +69,7 @@ It's actually common practice in Pioneer to name the function after the event:
 
 ```lua
 local onGameStart = function ()
-	UI.Message ('Welcome to Pioneer!')
+    UI.Message ('Welcome to Pioneer!')
 end
 
 EventQueue.onGameStart:Connect(onGameStart)
@@ -93,12 +93,12 @@ The script itself makes use of translated strings by getting the translator func
 
 ```lua
 Translate:Add({
-	English = {
-		['Please, help me!'] = 'Please, help me!',
-	},
-	Deutsch = {
-		['Please, help me!'] = 'Bitte, hilf mir!',
-	},
+    English = {
+        ['Please, help me!'] = 'Please, help me!',
+    },
+    Deutsch = {
+        ['Please, help me!'] = 'Bitte, hilf mir!',
+    },
 })
 ```
 
@@ -139,14 +139,14 @@ Here is an example of adding an advert. The effect of clicking the advert is sim
 ```lua
 local onCreateBB = function (station)
 
-	-- This function can be in any scope that's visible when AddAdvert() is called
-	local sendStationName = function ()
-		UI.Message(station.label)
-	end
+    -- This function can be in any scope that's visible when AddAdvert() is called
+    local sendStationName = function ()
+        UI.Message(station.label)
+    end
 
-	if station.type == 'STARPORT_ORBITAL' then
-		station:AddAdvert('Need the name of this station?',sendStationName)
-	end
+    if station.type == 'STARPORT_ORBITAL' then
+        station:AddAdvert('Need the name of this station?',sendStationName)
+    end
 end
 
 EventQueue.onCreateBB:Connect(onCreateBB)
@@ -176,21 +176,21 @@ The following example doesn't have any clickable options, but does have a custom
 
 ```lua
 local populateForm = function (form)
-	local facedata = {
-		name = "Bob",
-		female = true,
-		title = "Lorry driver",
-	}
+    local facedata = {
+        name = "Bob",
+        female = true,
+        title = "Lorry driver",
+    }
 
-	form:SetTitle('This appears above the face picture')
-	form:SetFace(facedata)
-	form:SetMessage([[This is the main message.
+    form:SetTitle('This appears above the face picture')
+    form:SetFace(facedata)
+    form:SetMessage([[This is the main message.
 
 It is normally a multi-line string.]])
 end
 
 local onCreateBB = function (station)
-	station:AddAdvert('This appears in the advert list',populateForm)
+    station:AddAdvert('This appears in the advert list',populateForm)
 end
 
 EventQueue.onCreateBB:Connect(onCreateBB)
@@ -219,8 +219,8 @@ When the advert was clicked in the main bulletin board list, it was passed the v
 Form options are declared like this:
 
 ```lua
-	form:AddOption('I am option one',1)
-	form:AddOption('I am option two',2)
+    form:AddOption('I am option one',1)
+    form:AddOption('I am option two',2)
 ```
 
 These options will appear with the specified caption, and will call ```onChat()```, which will receive the form object, the advert reference and the number that was specified after the caption in ```AddOption()```.
@@ -284,40 +284,40 @@ Here, every time ```onChat()``` is called, regardless of the specified option, t
 Ain alternative format might be this:
 ```lua
 local onChat = function (form, ref, option)
-	form:Clear()
+    form:Clear()
 
-	local options = {
-		[0] = function ()
-			form:SetTitle("Favourite colour")
-			form:SetMessage("What's your favourite colour?")
+    local options = {
+        [0] = function ()
+            form:SetTitle("Favourite colour")
+            form:SetMessage("What's your favourite colour?")
 
-			form:AddOption("Red",       1)
-			form:AddOption("Green",     2)
-			form:AddOption("Yellow",    3)
-			form:AddOption("Blue",      4)
-			form:AddOption("Hang up.", -1)
-		end,
-		[1] = function ()
-			form:SetMessage("Ahh red, the colour of raspberries.")
-			form:AddOption("Hang up.", -1)
-		end,
-		[2] = function ()
-			form:SetMessage("Ahh green, the colour of trees.")
-			form:AddOption("Hang up.", -1)
-		end,
-		[3] = function ()
-			form:SetMessage("Ahh yellow, the colour of the sun.")
-			form:AddOption("Hang up.", -1)
-		end,
-		[4] = function ()
-			form:SetMessage("Ahh blue, the colour of the ocean.")
-			form:AddOption("Hang up.", -1)
-		end,
-		[5] = function ()
-			form:Close()
-		end
-	}
-	options[option]()
+            form:AddOption("Red",       1)
+            form:AddOption("Green",     2)
+            form:AddOption("Yellow",    3)
+            form:AddOption("Blue",      4)
+            form:AddOption("Hang up.", -1)
+        end,
+        [1] = function ()
+            form:SetMessage("Ahh red, the colour of raspberries.")
+            form:AddOption("Hang up.", -1)
+        end,
+        [2] = function ()
+            form:SetMessage("Ahh green, the colour of trees.")
+            form:AddOption("Hang up.", -1)
+        end,
+        [3] = function ()
+            form:SetMessage("Ahh yellow, the colour of the sun.")
+            form:AddOption("Hang up.", -1)
+        end,
+        [4] = function ()
+            form:SetMessage("Ahh blue, the colour of the ocean.")
+            form:AddOption("Hang up.", -1)
+        end,
+        [5] = function ()
+            form:Close()
+        end
+    }
+    options[option]()
 end
 ```
 
