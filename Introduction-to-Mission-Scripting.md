@@ -120,6 +120,8 @@ The translator is fully documented in the codedoc.
 
 ### The BBS advert
 
+*note: Information in this section is likely to become out of date after the libRocket interface is introduced*
+
 Adverts are placed onto a BBS by calling the station's ```AddAdvert()``` method, once the bulletin board has been created. Depending on the nature of your script, you might want to always place one advert on every station (as seen with the Breakdowns & Servicing script), or you might want to place an arbitrary number of adverts on a given station (as seen with deliveries, or assassinations).
 
 The opportunities to add an advert are presented by two events. ```onCreateBB``` is the obvious one; there is also ```onUpdateBB```, which is called for all existing bulletin boards in the current system, approximately once every hour or two. The actual interval is not particularly predictable.
@@ -160,6 +162,8 @@ Clicking on the advert causes this to happen:
 Even though the only thing our function did was to send a message to the console (visible at the bottom), you can see that Pioneer automatically created a form for our advert. The only control is the "Go back" button, and the name and face are defaulted to that which was displayed on the main bulletin board.
 
 ### The BBS form
+
+*note: Information in this section is likely to become out of date after the libRocket interface is introduced*
 
 ### The player's mission list
 
