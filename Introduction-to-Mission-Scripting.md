@@ -153,11 +153,13 @@ EventQueue.onCreateBB:Connect(onCreateBB)
 ```
 
 This code will create an advert:
+
 ![Advert created by code, above](images/scripting/interact.bbsad.1.png)
 
 Looking at the image, you will notice that my advert has appeared at a completely arbitrary location on the bulletin board. There is no way to specify the location, and no way to determine it.
 
 Clicking on the advert causes this to happen:
+
 ![An empty form](images/scripting/interact.bbsad.2.png)
 
 Even though the only thing our function did was to send a message to the console (visible at the bottom), you can see that Pioneer automatically created a form for our advert. The only control is the "Go back" button, and the name and face are defaulted to that which was displayed on the main bulletin board.
@@ -197,11 +199,13 @@ EventQueue.onCreateBB:Connect(onCreateBB)
 ```
 
 As before, an advert was created:
+
 ![Advert created by code, above](images/scripting/interact.bbsad.3.png)
 
 Randomly, it has appeared at the top of the list.
 
 Clicking on the advert causes this to happen:
+
 ![A populated form](images/scripting/interact.bbsad.4.png)
 
 Now we can see that ```populateForm``` was called, and it successfully filled the form with content.  All of the face options were optional; if they aren't provided, Pioneer will choose random values. I have left out a couple of options here; it's wise to specify them all, because after a saved game is loaded, it's the script's job to make sure that the same face appears (see "surviving a reload").
@@ -353,6 +357,7 @@ table.insert(mission_storage,Game.player:AddMission({
 ```
 
 This creates visible missions on the mission screen:
+
 ![New missions](images/scripting/interact.misscrn.1.png)
 
 These missions will remain exactly like that forever, unless a script explicitly makes changes. There is no automatic logic, and no automatic removal. Your script *must* keep track of them. In this example, I have the references in the mission_storage table.
@@ -364,6 +369,7 @@ Game.player:UpdateMission(mission_storage[1],{status='COMPLETED'})
 ```
 
 The updated information can be a partial table. The unspecified members will remain unchanged:
+
 ![New missions](images/scripting/interact.misscrn.2.png)
 
 
@@ -374,6 +380,7 @@ local due_date = Game.player:GetMission(mission_storage[2]).due
 Game.player:UpdateMission(mission_storage[2],{due = due_date + 600})
 ```
 The result:
+
 ![New missions](images/scripting/interact.misscrn.3.png)
 
 The ```RemoveMission()``` method allows a script to remove a mission. Here I remove the completed one:
@@ -382,6 +389,7 @@ Game.player:RemoveMission(mission_storage[1])
 table.remove(mission_storage,1)
 ```
 And here it isn't:
+
 ![New missions](images/scripting/interact.misscrn.4.png)
 
 ### Mission flavours
