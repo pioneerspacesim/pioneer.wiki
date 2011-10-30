@@ -108,6 +108,10 @@ Adverts are placed onto a BBS by calling the station's ```AddAdvert()``` method,
 
 The opportunities to add an advert are presented by two events. ```onCreateBB``` is the obvious one; there is also ```onUpdateBB```, which is called for all existing bulletin boards in the current system, approximately once every hour or two. The actual interval is not particularly predictable.
 
+The ```AddAdvert()``` method takes three arguments. The first is the text that will appear on the advert. The second is the function that will be called when the player clicks the advert. The third is optional, and is a function that can be called when the advert is deleted for any reason.
+
+```AddAdvert()``` returns a reference number, which can subsequently be used to remove the advert using ```RemoveAdvert()```.
+
 ### The BBS form
 
 ### The player's mission list
