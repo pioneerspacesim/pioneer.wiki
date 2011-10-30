@@ -148,6 +148,15 @@ end
 
 EventQueue.onCreateBB:Connect(onCreateBB)
 ```
+This code will create an advert:
+![Advert created by code, above](images/scripting/interact.bbsad.1.png)
+
+Looking at the image, you will notice that my advert has appeared at a completely arbitrary location on the bulletin board. There is no way to specify the location, and no way to determine it.
+
+Clicking on the advert causes this to happen:
+![An empty form](images/scripting/interact.bbsad.1.png)
+
+Even though the only thing our function did was to send a message to the console (visible at the bottom), you can see that Pioneer automatically created a form for our advert. The only control is the "Go back" button, and the name and face are defaulted to that which was displayed on the main bulletin board.
 
 ### The BBS form
 
