@@ -171,6 +171,6 @@ Even though the only thing our function did was to send a message to the console
 
 ### Maintaining immersion
 
-Fictionally, of course, this bulletin board is visible to any and all ships that dock at teh space station, not just the player. 
+Fictionally, of course, this bulletin board is visible to any and all ships that dock at the space station, not just the player. 
 
 ## Surviving a reload
