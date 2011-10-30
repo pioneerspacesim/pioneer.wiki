@@ -170,7 +170,7 @@ Once the player has clicked on an advert, they are presented with a form.  Each 
 
 The form itself is passed to the function specified in the ```SpaceStation.AddAdvert()``` method.  In the example above, that function would be ```sendStationName()```, which simply ignored any parameters sent to it.  This resulted in the form being blank.
 
-The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons. ```Clear()``` removes the message and options, but preserves the title and facem, while ```Close()``` acts the same way as the "Go back" button.
+The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons. ```Clear()``` removes the Message and Options, but preserves the Title and Face, while ```Close()``` acts the same way as the "Go back" button.
 
 The following example doesn't have any clickable options, but does have a customized form:
 
@@ -204,9 +204,82 @@ Randomly, it has appeared at the top of the list.
 Clicking on the advert causes this to happen:
 ![A populated form](images/scripting/interact.bbsad.4.png)
 
-Now we can see that ```populateForm``` was called, and it successfully filled the form with content.
+Now we can see that ```populateForm``` was called, and it successfully filled the form with content.  All of the face options were optional; if they aren't provided, Pioneer will choose random values. I have left out a couple of options here; it's wise to specify them all, because after a saved game is loaded, it's the script's job to make sure that the same face appears (see "surviving a reload").
 
 ### Adding options to the form
+
+In the example above, I created a function named ```populateForm()``` which was run when the advert button was clicked.  That's not the only time it can be run; it is also run whenever options on its form are clicked.
+
+To make use of this, it is passed two additional parameters, both of which ```populateForm()``` ignored.  The first parameter is the form object, the second is the advert's unique reference and the third is the number of the option that was clicked. Because it handles all chat events, by convention we instead name this function ```onChat()```, which is how it chall be named from now on.
+
+The previous example did not store or use the value returned by ```AddAdvert()```.  It is this value which is sent as the second parameter; very useful if your script adds several adverts, each of which might have slightly differently worded content.
+
+When the advert was clicked in the main bulletin board list, it was passed the value ```0``` as the option.
+
+Form options are declared like this:
+
+```lua
+	form:AddOption('I am option one',1)
+	form:AddOption('I am option two',2)
+```
+
+These options will appear with the specified caption, and will call ```onChat()```, which will receive the form object, the advert reference and the number that was specified after the caption in ```AddOption()```.
+
+The codedoc has a brilliant example of a complete onChat, which I will reproduce here:
+```lua
+local onChat = function (form, ref, option)
+    form:Clear()
+
+    -- option 0 is called when the form is first activated from the
+    -- bulletin board
+    if option == 0 then
+
+        form:SetTitle("Favourite colour")
+        form:SetMessage("What's your favourite colour?")
+
+        form:AddOption("Red",       1)
+        form:AddOption("Green",     2)
+        form:AddOption("Yellow",    3)
+        form:AddOption("Blue",      4)
+        form:AddOption("Hang up.", -1)
+
+        return
+    end
+
+    -- option 1 - red
+    if option == 1 then
+        form:SetMessage("Ahh red, the colour of raspberries.")
+        form:AddOption("Hang up.", -1)
+        return
+    end
+
+    -- option 2 - green
+    if option == 2 then
+        form:SetMessage("Ahh green, the colour of trees.")
+        form:AddOption("Hang up.", -1)
+        return
+    end
+
+    -- option 3 - yellow
+    if option == 3 then
+        form:SetMessage("Ahh yellow, the colour of the sun.")
+        form:AddOption("Hang up.", -1)
+        return
+    end
+
+    -- option 4 - blue
+    if option == 4 then
+        form:SetMessage("Ahh blue, the colour of the ocean.")
+        form:AddOption("Hang up.", -1)
+        return
+    end
+
+    -- only option left is -1, hang up
+    form:Close()
+end
+```
+
+Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared.  The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from teh player.
 
 ### The player's mission list
 
