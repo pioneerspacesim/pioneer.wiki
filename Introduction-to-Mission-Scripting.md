@@ -170,7 +170,43 @@ Once the player has clicked on an advert, they are presented with a form.  Each 
 
 The form itself is passed to the function specified in the ```SpaceStation.AddAdvert()``` method.  In the example above, that function would be ```sendStationName()```, which simply ignored any parameters sent to it.  This resulted in the form being blank.
 
-The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons. ```Clear()``` makes the form blank again, and ```Close()``` acts the same way as the "Go back" button.
+The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons. ```Clear()``` removes the message and options, but preserves the title and facem, while ```Close()``` acts the same way as the "Go back" button.
+
+The following example doesn't have any clickable options, but does have a customized form:
+
+```lua
+local populateForm = function (form)
+	local facedata = {
+		name = "Bob",
+		female = true,
+		title = "Lorry driver",
+	}
+
+	form:SetTitle('This appears above the face picture')
+	form:SetFace(facedata)
+	form:SetMessage([[This is the main message.
+
+It is normally a multi-line string.]])
+end
+
+local onCreateBB = function (station)
+	station:AddAdvert('This appears in the advert list',populateForm)
+end
+
+EventQueue.onCreateBB:Connect(onCreateBB)
+```
+
+As before, an advert was created:
+![Advert created by code, above](images/scripting/interact.bbsad.3.png)
+
+Randomly, it has appeared at the top of the list.
+
+Clicking on the advert causes this to happen:
+![An empty form](images/scripting/interact.bbsad.4.png)
+
+Now we can see that ```populateForm``` was called, and it successfully filled the form with content.
+
+### Adding options to the form
 
 ### The player's mission list
 
