@@ -169,7 +169,7 @@ Once the player has clicked on an advert, they are presented with a form.  Each 
 
 The form itself is passed to the function specified in the ```SpaceStation.AddAdvert()``` method.  In the example above, that function would be ```sendStationName()```, which simply ignored any parameters sent to it.  This resulted in the form being blank.
 
-The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons, and ```Close()``` acts the same way as the "Go back" button.
+The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons. ```Clear()``` makes the form blank again, and ```Close()``` acts the same way as the "Go back" button.
 
 ### The player's mission list
 
