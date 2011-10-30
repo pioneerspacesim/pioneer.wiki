@@ -361,7 +361,7 @@ This creates visible missions on the mission screen:
 
 ![New missions](images/scripting/interact.misscrn.1.png)
 
-These missions will remain exactly like that forever, unless a script explicitly makes changes. There is no automatic logic, and no automatic removal. Your script *must* keep track of them. In this example, I have the references in the mission_storage table.
+These missions will remain exactly like that forever, unless a script explicitly makes changes. There is no automatic logic, and no automatic removal. Your script *must* keep track of them. In this example, I have the references in the ```mission_storage``` table.
 
 The ```UpdateMission()``` method allows a script to alter any detail. The status can be ```'ACTIVE'```,``` 'FAILED'``` or ```'COMPLETED'```. I'm going to change the status of the first mission to ```'COMPLETED'```.
 
