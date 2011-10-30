@@ -353,7 +353,7 @@ table.insert(mission_storage,Game.player:AddMission({
 ```
 
 This creates visible missions on the mission screen:
-
+![New missions](images/scripting/interact.misscrn.1.png)
 
 These missions will remain exactly like that forever, unless a script explicitly makes changes. There is no automatic logic, and no automatic removal. Your script *must* keep track of them. In this example, I have the references in the mission_storage table.
 
@@ -364,6 +364,7 @@ Game.player:UpdateMission(mission_storage[1],{status='COMPLETED'})
 ```
 
 The updated information can be a partial table. The unspecified members will remain unchanged:
+![New missions](images/scripting/interact.misscrn.2.png)
 
 
 The ```GetMission()``` method allows a script to read data from a mission, if the script has the reference. It returns a table with that information. Here, I'm going to add ten minutes to the deadline of the second mission:
@@ -372,12 +373,16 @@ The ```GetMission()``` method allows a script to read data from a mission, if th
 local due_date = Game.player:GetMission(mission_storage[2]).due
 Game.player:UpdateMission(mission_storage[2],{due = due_date + 600})
 ```
+The result:
+![New missions](images/scripting/interact.misscrn.3.png)
 
 The ```RemoveMission()``` method allows a script to remove a mission. Here I remove the completed one:
 ```lua
 Game.player:RemoveMission(mission_storage[1])
 table.remove(mission_storage,1)
 ```
+And here it isn't:
+![New missions](images/scripting/interact.misscrn.4.png)
 
 ### Mission flavours
 
