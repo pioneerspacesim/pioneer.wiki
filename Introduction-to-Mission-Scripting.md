@@ -116,7 +116,7 @@ UI.Message(t('Please, help me!'))
 
 This would put "*Please, help me!*" on the screens of English players, and "*Bitter, hilf mir!*" on the screens of German players.
 
-The translator is fully documented in the codedoc.
+The translator is fully documented in the codedoc. For the remainder of the document, I shall be using string literals. This is for clarity only; all custom scripts should be fully translatable if they are intended to be included with the game.
 
 ### The BBS advert
 
@@ -134,7 +134,7 @@ It's the job of the scripter to decide how many, if any, adverts to add to a bul
 
 One important thing to bear in mind is that the script cannot query a bulletin boad to find out what adverts already exist. Each script must carefully track each advert that it has created if it is to have any control over how long they remain, and to be able to re-create them after a reload.
 
-Here is an example of adding an advert. The effect of clicking the advert is simply to send a message to the player console with the name of the station. The advert is only added if the station is in space. There is no mission here, and I'm deliberately not using the ```Translate``` system; I am simply illustrating the mechanics of adding the advert.
+Here is an example of adding an advert. The effect of clicking the advert is simply to send a message to the player console with the name of the station. The advert is only added if the station is in space. There is no mission here; I am simply illustrating the mechanics of adding the advert.
 
 ```lua
 local onCreateBB = function (station)
