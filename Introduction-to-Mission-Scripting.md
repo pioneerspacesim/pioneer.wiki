@@ -355,7 +355,7 @@ table.insert(mission_storage,Game.player:AddMission({
     status = 'ACTIVE'
 }))
 ```
-I don't recommend using ```Game.player.frameBody.path``` here. I'm only using it because it always returns somthing, whether docked or not. A real mission would probably use a space station here.
+I don't recommend using ```Game.player.frameBody.path``` here. I'm only using it because it always returns something, whether docked or not. A real mission would probably use a space station here.
 
 This creates visible missions on the mission screen:
 
