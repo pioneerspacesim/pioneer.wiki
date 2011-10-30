@@ -148,6 +148,7 @@ end
 
 EventQueue.onCreateBB:Connect(onCreateBB)
 ```
+
 This code will create an advert:
 ![Advert created by code, above](images/scripting/interact.bbsad.1.png)
 
