@@ -4,3 +4,4 @@ Design and development discussions occur on IRC and on [piratepad.net](http://pi
 * [[Design Goals|Discussion.Design Goals]] ([piratepad](http://piratepad.net/2vawfs5c1l); also touches on the question of how the project should be run, and includes some information on development history)
 * [[Input System|Discussion.Input System]] ([piratepad](http://piratepad.net/nW3HjJQtGt))
 * [[Sysgen and Custom Systems|Discussion.Sysgen and Custom Systems]] ([piratepad](http://piratepad.net/PoS3jdjgYd); note: a big part of this idea was determined to be incompatible with our requirements, so the final conclusion is much closer to the existing structure, just cleaned up and properly isolated)
+* FTL jumps ([pastebin #1](http://pastebin.com/Re20q6rU) [pastebin #2](http://pastebin.com/cuEHctsi))
