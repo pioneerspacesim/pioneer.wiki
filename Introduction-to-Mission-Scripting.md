@@ -456,6 +456,10 @@ local flavour = all_flavours[Engine.rand:Integer(1,#all_flavours)]
 
 ### Maintaining immersion
 
-Fictionally, of course, this bulletin board is visible to any and all ships that dock at the space station, not just the player. 
+Fictionally, of course, this bulletin board is visible to any and all ships that dock at the space station, not just the player. It is important that bulletin board missions are not all scaled to the capabilities of the player. Delivery missions with unreasonable deadlines should not be ruled out. Neither should cargo missions requiring much more cargo space than the player's ship has, or combat missions for which the player is completely unqualified.
+
+These missions should deal with the player gracefully; either allowing them to fail, and providing consequences, or preventing them from being given the mission.
+
+It's also important, if your script serves many instances of a mission, to periodically clear away bulletin board adverts and place new ones. Not just those with obvious time constraints, but any others; the assumption that the player should make is that perhaps some other character has taken these missions.
 
 ## Surviving a reload
