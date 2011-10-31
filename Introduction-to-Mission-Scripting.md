@@ -395,6 +395,30 @@ And here it isn't:
 
 ### Mission flavours
 
+A script can define a mission, and then place many instances of it onto many bulletin boards. A script that introduces many instances should provide some variety; it would harm immersion if all delivery missions were worded identically, for example.
+
+To introduce variety, we can use tables, which contain all of the lines needed for bulletin board forms, messages and so forth. It's then a simple matter to use a similar, but differently worded, table to make the same misison appear different. A flavour might look like this:
+
+```lua
+{
+    title = "Shill bidder wanted for auction",
+    greeting = "Hi there.  Want to earn some quick cash?",
+    yesplease = "Sure.  What do you need me to do?",
+    nothanks = "No, ta - this looks a bit shady.",
+}
+```
+
+An alternative flavour might look like this:
+
+```lua
+{
+     title = "Help me win an auction.",
+     greeting = "Hello.  I'll pay you to place fake bids for me.  Interested?",
+     yesplease = "Yes, I like to live dangerously.",
+     nothanks = "No thanks; I'd rather not get arrested for fraud.",
+}
+```
+
 ### Maintaining immersion
 
 Fictionally, of course, this bulletin board is visible to any and all ships that dock at the space station, not just the player. 
