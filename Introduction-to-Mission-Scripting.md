@@ -168,11 +168,11 @@ Even though the only thing our function did was to send a message to the console
 
 *note: Information in this section is likely to become out of date after the libRocket interface is introduced*
 
-Once the player has clicked on an advert, they are presented with a form.  Each advert has only one form.  The content of the form is added by the script, and can be modified at any time.  It consists of a title, a face, a message and zero or more clickable options.
+Once the player has clicked on an advert, they are presented with a form. Each advert has only one form. The content of the form is added by the script, and can be modified at any time. It consists of a title, a face, a message and zero or more clickable options.
 
-The form itself is passed to the function specified in the ```SpaceStation.AddAdvert()``` method.  In the example above, that function would be ```sendStationName()```, which simply ignored any parameters sent to it.  This resulted in the form being blank.
+The form itself is passed to the function specified in the ```SpaceStation.AddAdvert()``` method. In the example above, that function would be ```sendStationName()```, which simply ignored any parameters sent to it. This resulted in the form being blank.
 
-The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left.  ```AddOption()``` adds clickable options with buttons. ```Clear()``` removes the Message and Options, but preserves the Title and Face, while ```Close()``` acts the same way as the "Go back" button.
+The form object which is passed to this function has methods for adding the content. ```SetTitle()``` and ```SetMessage()``` each accept a string. ```SetFace()``` takes a table of information which defines the photofit face on the left. ```AddOption()``` adds clickable options with buttons. ```Clear()``` removes the Message and Options, but preserves the Title and Face, while ```Close()``` acts the same way as the "Go back" button.
 
 The following example doesn't have any clickable options, but does have a customized form:
 
@@ -208,15 +208,15 @@ Clicking on the advert causes this to happen:
 
 ![A populated form](images/scripting/interact.bbsad.4.png)
 
-Now we can see that ```populateForm``` was called, and it successfully filled the form with content.  All of the face options were optional; if they aren't provided, Pioneer will choose random values. I have left out a couple of options here; it's wise to specify them all, because after a saved game is loaded, it's the script's job to make sure that the same face appears (see "surviving a reload").
+Now we can see that ```populateForm``` was called, and it successfully filled the form with content. All of the face options were optional; if they aren't provided, Pioneer will choose random values. I have left out a couple of options here; it's wise to specify them all, because after a saved game is loaded, it's the script's job to make sure that the same face appears (see "surviving a reload").
 
 ### Adding options to the form
 
-In the example above, I created a function named ```populateForm()``` which was run when the advert button was clicked.  That's not the only time it can be run; it is also run whenever options on its form are clicked.
+In the example above, I created a function named ```populateForm()``` which was run when the advert button was clicked. That's not the only time it can be run; it is also run whenever options on its form are clicked.
 
-To make use of this, it is passed two additional parameters, both of which ```populateForm()``` ignored.  The first parameter is the form object, the second is the advert's unique reference and the third is the number of the option that was clicked. Because it handles all chat events, by convention we instead name this function ```onChat()```, which is how it chall be named from now on.
+To make use of this, it is passed two additional parameters, both of which ```populateForm()``` ignored. The first parameter is the form object, the second is the advert's unique reference and the third is the number of the option that was clicked. Because it handles all chat events, by convention we instead name this function ```onChat()```, which is how it chall be named from now on.
 
-The previous example did not store or use the value returned by ```AddAdvert()```.  It is this value which is sent as the second parameter; very useful if your script adds several adverts, each of which might have slightly differently worded content.
+The previous example did not store or use the value returned by ```AddAdvert()```. It is this value which is sent as the second parameter; very useful if your script adds several adverts, each of which might have slightly differently worded content.
 
 When the advert was clicked in the main bulletin board list, it was passed the value ```0``` as the option.
 
@@ -283,7 +283,7 @@ local onChat = function (form, ref, option)
 end
 ```
 
-Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared.  The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from the player.
+Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared. The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from the player.
 
 Ain alternative format might be this:
 ```lua
@@ -331,7 +331,7 @@ Once the player has negotiated with your form, there might well be a mission in 
 
 The player needs a way to keep track of all the missions that they have agreed to undertake. Pioneer provides this through the player's mission screen, which they can access at any time using the F3 button, and looking at the missions tab.
 
-The content of this screen is controlled by some methods on the ```Player``` object, which can always be found at ```Game.player```, and which inherits from ```Ship``` and ```Body```. Missions are added to the screen using the ```AddMission()``` method.  It takes a table of info, and returns an integer reference to that mission, which should be stored so that it can be updated or removed later.  So, it usually looks a little like ```ref = Game.player:AddMission(table_of_info)```.
+The content of this screen is controlled by some methods on the ```Player``` object, which can always be found at ```Game.player```, and which inherits from ```Ship``` and ```Body```. Missions are added to the screen using the ```AddMission()``` method. It takes a table of info, and returns an integer reference to that mission, which should be stored so that it can be updated or removed later. So, it usually looks a little like ```ref = Game.player:AddMission(table_of_info)```.
 
 In practice, it might look more like this:
 ```lua
@@ -402,8 +402,8 @@ To introduce variety, we can use tables, which contain all of the lines needed f
 ```lua
 {
     title = "Shill bidder wanted for auction",
-    greeting = "Hi there.  Want to earn some quick cash?",
-    yesplease = "Sure.  What do you need me to do?",
+    greeting = "Hi there. Want to earn some quick cash?",
+    yesplease = "Sure. What do you need me to do?",
     nothanks = "No, ta - this looks a bit shady.",
 }
 ```
@@ -413,7 +413,7 @@ An alternative flavour might look like this:
 ```lua
 {
      title = "Help me win an auction.",
-     greeting = "Hello.  I'll pay you to place fake bids for me.  Interested?",
+     greeting = "Hello. I'll pay you to place fake bids for me. Interested?",
      yesplease = "Yes, I like to live dangerously.",
      nothanks = "No thanks; I'd rather not get arrested for fraud.",
 }
@@ -428,14 +428,14 @@ The ```Translate:AddFlavour()``` method allows a flavour to be added, and marked
 ```lua
 Translate:AddFlavour('English','TestModule',{
      title = "Shill bidder wanted for auction",
-     greeting = "Hi there.  Want to earn some quick cash?",
-     yesplease = "Sure.  What do you need me to do?",
+     greeting = "Hi there. Want to earn some quick cash?",
+     yesplease = "Sure. What do you need me to do?",
      nothanks = "No, ta - this looks a bit shady.",
 })
 
 Translate:AddFlavour('English','TestModule',{
      title = "Help me win an auction.",
-     greeting = "Hello.  I'll pay you to place fake bids for me.  Interested?",
+     greeting = "Hello. I'll pay you to place fake bids for me. Interested?",
      yesplease = "Yes, I like to live dangerously.",
      nothanks = "No thanks; I'd rather not get arrested for fraud.",
 })
