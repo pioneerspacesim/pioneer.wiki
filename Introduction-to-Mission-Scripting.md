@@ -443,7 +443,7 @@ Translate:AddFlavour('English','TestModule',{
 
 As an added benefit, ```Translate:AddFlavour()``` checks all flavour tables for uniformity. It does this by comparing all of the table's keys with that of the first English flavour that was specified; a technical consequence of this is that an English flavour needs to come first in your ```Languages.lua``` file, otherwise Pioneer will give you an error.
 
-To fetch the flavours into your script, use ```Translate.GetFlavours()```. It takes a single argument, which is the module name your specified as ```AddFlavour()```'s second parameter. It doesn't matter to ```Translate``` how many flavours there are in each language, or whether it's an equal number. If my current language is not English, and has no flavours in that language, English flavours will be used instead. If there is only one flavour in my language, I will only see that one variety.
+To fetch the flavours into your script, use ```Translate.GetFlavours()```. It takes a single argument, which is the module name that was specified in ```AddFlavour()```'s second parameter. It doesn't matter to ```Translate``` how many flavours there are in each language, or whether it's an equal number. If my current language is not English, and has no flavours in that language, English flavours will be used instead. If there is only one flavour in my language, I will only see that one variety.
 
 The following example will select a random flavour from my flavour tables.
 
