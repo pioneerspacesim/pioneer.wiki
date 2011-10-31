@@ -465,3 +465,35 @@ It's also important, if your script serves many instances of a mission, to perio
 ## Surviving a reload
 
 When a game is saved, a script is responsible for informing Pioneer exactly which of its data need to be saved. If nothing is specified, nothing will be saved at all. Similarly, after a game is loaded, a script is responsible for restoring all of its saved data; re-creating bulletin board adverts, the player's mission details, and any run-time state.
+
+Here is a simple form. If a new game is started, you will see this on every bulletin board that you visit:
+
+```lua
+local onChat = function (form, ref, option)
+    form:Clear()
+    form:SetMessage("Hello!")
+end
+
+local onCreateBB = function (station)
+    station:AddAdvert('Click here for a greeting',)
+end
+
+EventQueue.onCreateBB:Connect(onCreateBB)
+```
+
+If, however, you save the game, then reload, you will not see it on any bulletin board that had been created in the current system before you saved. ```onCreateBB``` will be triggered for any subsequently created bulletin boards, but not for those that already existed. It isn't appropriate to have scripts create new adverts just because a player has loaded; instead, it's the responsibility of the script to tell Pioneer what to save, and to use those saved data to restore all adverts after the game is loaded. The same goes for player missions, and any working data that the script is using.
+
+There are two things we need to do to achieve all of this.
+
+- We need to track everything that the script is doing.
+- We need to be able to pack this away for saving, and bring it back after loading.
+
+### Tracking everything that we are doing
+
+Any local table that is declared in file scope is visible to the entire script, without affecting any other scripts. Essential data should be kept in such tables.
+
+
+
+### Serializing: Packing away for saving
+
+### Deserializing: Un-packing after loading
