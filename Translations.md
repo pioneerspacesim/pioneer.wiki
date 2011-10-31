@@ -1,4 +1,3 @@
-
 Pioneer aims to be internationalized.  To this end, there is support for multiple languages in Pioneer.  This document specifies how the languages are defined, and how somebody can translate Pioneer to a new one.
 
 Localization is not a current aim.  The game is set in the distant future; any cultural conventions will be drawn from the fictional premise of the game.
@@ -48,7 +47,7 @@ Translatable phrases in Lua modules are defined as tables within Lua files.  The
 
 Languages are defined as a single Lua table, which contains each language's name as a key, and a further table as that language's dictionary.  This is passed to the Translate:Add() function as a single parameter.  English *must* be defined first, otherwise the game can crash.  A simple example is as follows:
 
-<pre>
+```lua
 Translate:Add({
     English = {
         WELCOME = 'Welcome',
@@ -59,7 +58,7 @@ Translate:Add({
         ["That's beautiful"] = 'Das ist wunderschön',
     }
 })
-</pre>
+```
 
 This example adds two phrases each to the English and German languages.  While a basic understanding of Lua is helpful, it shouldn't be absolutely necessary.
 
@@ -75,25 +74,25 @@ Flavours are defined as a simple Lua table, and are passed to the Translate:AddF
 
 A flavours can be added like this:
 
-<pre>
+```lua
 Translate:AddFlavour('English','TestModule',{
      title = "Shill bidder wanted for auction",
      greeting = "Hi there.  Want to earn some quick cash?",
      yesplease = "Sure.  What do you need me to do?",
      nothanks = "No, ta - this looks a bit shady.",
 })
-</pre>
+```
 
 And another:
 
-<pre>
+```lua
 Translate:AddFlavour('English','TestModule',{
      title = "Help me win an auction.",
      greeting = "Hello.  I'll pay you to place fake bids for me.  Interested?",
      yesplease = "Yes, I like to live dangerously.",
      nothanks = "No thanks; I'd rather not get arrested for fraud.",
 })
-</pre>
+```
 
 The language is specified in the first line as **English**, and after the language comes the module name, which in this example is **testmodule**.  To add a German flavour, simply copy that structure, change the 'English' to 'Deutsch' and translate the strings between the quotes.  As before, if you see tokens like {this}, do not alter them.  They will be replaced by another value during the game.
 
