@@ -693,3 +693,9 @@ EventQueue.onGameStart:Connect(onGameStart)
 EventQueue.onCreateBB:Connect(onCreateBB)
 Serializer:Register("TestModule", serialize, unserialize)
 ```
+
+Although the example is functional, it has been coded with brevity alone in mind. I would not recommend using this as the basis for a mission without at least completely rewriting ```onChat()```, and possibly tidying up the temporary loop variable names.
+
+The codedoc is complete and accurate, and the scripts provided with Pioneer are good examples themselves. The API is extensive, but if you find that there are additonal things you would like to be able to do, or information you would like from Pioneer, the dev team are willing to extend the API to accommodate script writers. Simply create a new issue on the [Github issue tracker](https://github.com/pioneerspacesim/pioneer/issues).
+
+Help is also always available on the [Pioneer forum](http://www.spacesimcentral.com/forum/viewforum.php?f=35) on SpaceSimCentral.com, and many of the dev team can be found on IRC at all hours - simply connect to Freenode (irc.freenode.net channel #pioneer).
