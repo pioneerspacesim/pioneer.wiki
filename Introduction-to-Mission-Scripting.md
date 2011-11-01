@@ -686,7 +686,7 @@ local serialize = function ()
 end
 
 local unserialize = function (data)
-	loaded_data = data
+    loaded_data = data
 end
 
 EventQueue.onGameStart:Connect(onGameStart)
