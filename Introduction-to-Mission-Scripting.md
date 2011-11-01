@@ -492,8 +492,120 @@ There are two things we need to do to achieve all of this.
 
 Any local table that is declared in file scope is visible to the entire script, without affecting any other scripts. Essential data should be kept in such tables.
 
+#### Tracking adverts
 
+It's important to be able to re-create an advert, so part of the process of making one should be storing that information. Your script will need to make a note of in which station the advert was placed, which flavour was used (if you have flavours), the face data that was used on the form and any unique information that was used, such as specific mission details, reward, etc. The simplest way to keep all of this together is in a table, gathering up the variables by name into keys of the same name:
 
-### Serializing: Packing away for saving
+```lua
+local advert = {
+    station = station,
+    flavour = flavour,   -- This will be a table
+    facedata = facedata, -- This will be a table
+    target = target,
+    destination = destination,
+    reward = reward,
+}
+```
 
-### Deserializing: Un-packing after loading
+Remember, the ```AddAdvert()``` method takes three arguments: The advert text, the ```onChat``` function and the ```onDelete``` function. It also returns a unique number, which lends itself nicely to storing the information away. That same unique number is passed to the onChat function, allowing onChat to check that stored information.
+
+The ```onDelete()``` function (again, we call it that by convention only) also accepts this reference as its argument, and is called whenever an advert is destroyed, whether that destruction be explicit (```RemoveAdvert()```) or implicit (the player hyperspaces away).
+
+So, we can track adverts that have been created, and stop rtacking any that have gone away. I'll do that using the reference returned by ```AddAvert()``` as the key to a file-scoped local table:
+
+```lua
+local all_flavours = Translate:GetFlavours('TestModule')
+local all_adverts = {}
+
+local onChat = function (form, ref, option)
+    form:Clear()
+    form:SetFace(all_adverts[ref].facedata)
+    form:SetMessage(all_adverts[ref].flavour.title)
+end
+
+local onDelete = function (advert_ref)
+    all_adverts[advert_ref] = nil
+end
+
+local onCreateBB = function (station)
+    local flavour = all_flavours[Engine.rand:Integer(1,#all_flavours)]
+    advert_ref = station:AddAdvert(flavour.title,onChat,onDelete)
+    local female = Engine.rand:Integer(1) == 1
+    all_adverts[advert_ref] = {
+        station = station,
+        flavour = flavour,
+        facedata = {
+            female = female,
+            name = NameGen.FullName(female),
+            seed = Engine.rand:Integer()
+        }
+    }
+end
+
+EventQueue.onCreateBB:Connect(onCreateBB)
+```
+
+#### Tracking missions
+
+This is less of a challenge. Whenever ```Player.AddMission()``` is called, it returns a reference to the mission. That reference can be stored in a file-local table, and that table can be iterated through, and ```Player.GetMission()``` called on each one. We can wrap these functions up:
+
+```lua
+local missionrefs = {}
+
+local AddMission = function(mission)
+    table.insert(missionrefs,Game.player:AddMission(mission))
+    return missionrefs[#missionrefs]
+end
+
+local RemoveMission = function(mref)
+    for i,m in ipairs(missionrefs) do
+        if m == mref then
+            table.remove(missionrefs,i)
+        end
+    end
+    Game.player:RemoveMission(mref)
+end
+```
+
+Now, instead of calling ```Game.player:AddMission()``` and ```Game.Player:RemoveMission()```, we just directly call our local functions, ```AddMission()``` and ```RemoveMission()```. They will send their argument on to the instance in ```Game.player```, and also store or remove the mission ref in the missionrefs table. There is now a record of which missions belong to this script.
+
+### Serializing: Packing away for saving and loading
+
+The ```Serializer``` object provides one method: ```Register```. It takes three arguments. The first is a name; a simple string with which to uniquely identify this script. It's probably sensible to re-use the name that was used for the ```Translate``` object's flavour methods. The second argument is the name of a function which will return a single table. The third argument is a function that will accept a single table.
+
+The second argument is your **serializer** function. The third is your **unserializer** function. By convention, we name these ```serialize``` and ```unserialize```.
+
+ ```serialize``` must return a table. This table must contain everything that you need to store to get your script working after a reload.
+
+ ```unserialize``` accepts a table, and does something with it.
+
+The most common way to deal with this is as follows (and this is very cut down):
+
+```lua
+local table_stuff_this_script_uses = {}
+local loaded_data
+
+-- The rest of the script goes here!
+
+local onGameStart
+    if loaded_data then
+        for k,v in loaded_data.table_stuff_this_script_uses do
+            table_stuff_this_script_uses[k] = v
+        end
+        loaded_data = nil
+    else
+        -- New game; do other stuff here perhaps
+    end
+end
+
+local serialize = function ()
+    return {table_stuff_this_script_uses = table_stuff_this_script_uses}
+end
+
+local unserialize = function (data)
+	loaded_data = data
+end
+
+EventQueue.onGameStart:Connect(onGameStart)
+Serializer:Register("TestModule", serialize, unserialize)
+```
