@@ -610,7 +610,7 @@ EventQueue.onGameStart:Connect(onGameStart)
 Serializer:Register("TestModule", serialize, unserialize)
 ```
 
-Now, combining that with the examples above, we get the following, which will save and load both the adverts and the missions tha tthe script created:
+Now, combining that with the examples above, we get the following, which will save and load both the adverts and the missions that the script created:
 
 ```lua
 local all_flavours = Translate:GetFlavours('TestModule')
