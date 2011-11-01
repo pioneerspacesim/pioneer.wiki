@@ -678,7 +678,7 @@ local RemoveMission = function(mref)
 end
 
 local serialize = function ()
-	local missions_in_full = {}
+    local missions_in_full = {}
     for k,mref in ipairs(missions) do
         table.insert(missions_in_full,Game.player:GetMission(mref))
     end
