@@ -1,4 +1,4 @@
-Pioneer is extensible, through the Lua scripting language. This document is intended to take the reader through the basics of coding up a mission for Pioneer, with a worked example. The assumption is made that the reader is already aware of basic programming concepts, and in particular has some knowledge of the Lua programming language.
+Pioneer is extensible through the Lua scripting language. This document is intended to take the reader through the basics of coding up a mission for Pioneer, with a worked example. The assumption is made that the reader is already aware of basic programming concepts, and in particular has some knowledge of the Lua programming language.
 
 If you are not familiar with Lua, the [lua-users wiki: Learning Lua](http://lua-users.org/wiki/LearningLua) page is a good place to start.
 
@@ -77,11 +77,11 @@ EventQueue.onGameStart:Connect(onGameStart)
 
 ## Interacting with the player: BBS forms
 
-The bulletin board system is currently the only place where real dialogue between a script and the player can take place. Bulletin can boards exist within any ```SpaceStation``` in the current system. They are created in a station the first time that a ship is either spawned, or lands, in that station. They continue to exist until the player leaves the system or quits the game. They are not saved in saved games, although a saved game contains information about which ones did exist.
+The bulletin board system is currently the only place where real dialogue between a script and the player can take place. Bulletin boards can exist within any ```SpaceStation``` in the current system. They are created in a station the first time that a ship is either spawned, or lands, in that station. They continue to exist until the player leaves the system or quits the game. They are not saved in saved games, although a saved game contains information about which ones did exist.
 
 When a bulletin board is created, the ```onCreateBB``` event is triggered, and passes the ```SpaceStation``` body in which that bulletin board was created. There is an exception to this: The event is not triggered after loading a game for those bulletin boards which, having existed at the time of saving, are re-created. The consequences of this will be covered later (see "surviving a reload").
 
-There are two components to any mission's entry on a bulletin board: The advert, and the form. The advert is the part that is displayed on the main bulletin board list, along with all the other entries. The form is the part that appears on screen when the player clicks the advert's button.
+There are two components to any mission's entry on a bulletin board: The advert and the form. The advert is the part that is displayed on the main bulletin board list, along with all the other entries. The form is the part that appears on screen when the player clicks the advert's button.
 
 ### Internationalization
 
@@ -214,7 +214,7 @@ Now we can see that ```populateForm``` was called, and it successfully filled th
 
 In the example above, I created a function named ```populateForm()``` which was run when the advert button was clicked. That's not the only time it can be run; it is also run whenever options on its form are clicked.
 
-To make use of this, it is passed two additional parameters, both of which ```populateForm()``` ignored. The first parameter is the form object, the second is the advert's unique reference and the third is the number of the option that was clicked. Because it handles all chat events, by convention we instead name this function ```onChat()```, which is how it chall be named from now on.
+To make use of this, it is passed two additional parameters, both of which ```populateForm()``` ignored. The first parameter is the form object, the second is the advert's unique reference and the third is the number of the option that was clicked. Because it handles all chat events, by convention we instead name this function ```onChat()```, which is how it shall be named from now on.
 
 The previous example did not store or use the value returned by ```AddAdvert()```. It is this value which is sent as the second parameter; very useful if your script adds several adverts, each of which might have slightly differently worded content.
 
@@ -285,7 +285,7 @@ end
 
 Here, every time ```onChat()``` is called, regardless of the specified option, the form is cleared. The option is checked, and the relevant content is added to the form. Any other functions can be called from here, and this is how the script gets input from the player.
 
-Ain alternative format might be this:
+An alternative format might be this:
 ```lua
 local onChat = function (form, ref, option)
     form:Clear()
@@ -511,7 +511,7 @@ Remember, the ```AddAdvert()``` method takes three arguments: The advert text, t
 
 The ```onDelete()``` function (again, we call it that by convention only) also accepts this reference as its argument, and is called whenever an advert is destroyed, whether that destruction be explicit (```RemoveAdvert()```) or implicit (the player hyperspaces away).
 
-So, we can track adverts that have been created, and stop rtacking any that have gone away. I'll do that using the reference returned by ```AddAvert()``` as the key to a file-scoped local table:
+So, we can track adverts that have been created, and stop tracking any that have gone away. I'll do that using the reference returned by ```AddAvert()``` as the key to a file-scoped local table:
 
 ```lua
 local all_flavours = Translate:GetFlavours('TestModule')
