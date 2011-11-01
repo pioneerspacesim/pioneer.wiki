@@ -682,7 +682,7 @@ local serialize = function ()
     for k,mref in ipairs(missions) do
         table.insert(missions_in_full,Game.player:GetMission(mref))
     end
-	return { all_adverts = all_adverts, missions = missions_in_full }
+    return { all_adverts = all_adverts, missions = missions_in_full }
 end
 
 local unserialize = function (data)
