@@ -575,9 +575,9 @@ The ```Serializer``` object provides one method: ```Register```. It takes three 
 
 The second argument is your **serializer** function. The third is your **unserializer** function. By convention, we name these ```serialize``` and ```unserialize```.
 
- ```serialize``` must return a table. This table must contain everything that you need to store to get your script working after a reload.
+ ```serialize``` must return a table. This table must contain everything that you need to store to get your script working after a reload. It will be run when the player saves the game.
 
- ```unserialize``` accepts a table, and does something with it.
+ ```unserialize``` accepts a table, and does something with it. It will be run by the serializer after the game is loaded, immediately before the rest of the script is run. It is passed the data that ```serialize``` returned at save time.
 
 The most common way to deal with this is as follows (and this is very cut down):
 
