@@ -609,3 +609,87 @@ end
 EventQueue.onGameStart:Connect(onGameStart)
 Serializer:Register("TestModule", serialize, unserialize)
 ```
+
+Now, combining that with the examples above, we get the following, which will save and load both the adverts and the missions tha tthe script created:
+
+```lua
+local all_flavours = Translate:GetFlavours('TestModule')
+local all_adverts = {}
+local missionrefs = {}
+
+local onGameStart = function ()
+	all_adverts = {}
+	missions = {}
+
+	if not loaded_data then return end
+
+	for k,ad in pairs(loaded_data.all_adverts) do
+		local ref = ad.station:AddAdvert(ad.flavour.title, onChat, onDelete)
+		all_adverts[ref] = ad
+	end
+	for k,mission in pairs(loaded_data.missions) do
+		local mref = Game.player:AddMission(mission)
+		table.insert(missions,mref)
+	end
+
+	loaded_data = nil
+end
+
+local onChat = function (form, ref, option)
+    form:Clear()
+    form:SetFace(all_adverts[ref].facedata)
+    form:SetMessage(all_adverts[ref].flavour.title)
+    -- some selective code here that will add missions, etc.
+end
+
+-- Other event handlers here that might change or remove missions or adverts
+
+local onDelete = function (advert_ref)
+    all_adverts[advert_ref] = nil
+end
+
+local onCreateBB = function (station)
+    local flavour = all_flavours[Engine.rand:Integer(1,#all_flavours)]
+    advert_ref = station:AddAdvert(flavour.title,onChat,onDelete)
+    local female = Engine.rand:Integer(1) == 1
+    all_adverts[advert_ref] = {
+        station = station,
+        flavour = flavour,
+        facedata = {
+            female = female,
+            name = NameGen.FullName(female),
+            seed = Engine.rand:Integer()
+        }
+    }
+end
+
+local AddMission = function(mission)
+    table.insert(missionrefs,Game.player:AddMission(mission))
+    return missionrefs[#missionrefs]
+end
+
+local RemoveMission = function(mref)
+    for i,m in ipairs(missionrefs) do
+        if m == mref then
+            table.remove(missionrefs,i)
+        end
+    end
+    Game.player:RemoveMission(mref)
+end
+
+local serialize = function ()
+	local missions_in_full = {}
+    for k,mref in ipairs(missions) do
+        table.insert(missions_in_full,Game.player:GetMission(mref))
+    end
+	return { all_adverts = all_adverts, missions = missions_in_full }
+end
+
+local unserialize = function (data)
+	loaded_data = data
+end
+
+EventQueue.onGameStart:Connect(onGameStart)
+EventQueue.onCreateBB:Connect(onCreateBB)
+Serializer:Register("TestModule", serialize, unserialize)
+```
