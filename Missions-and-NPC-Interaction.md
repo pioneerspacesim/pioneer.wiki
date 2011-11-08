@@ -171,6 +171,12 @@ likely to accept work as crew on a pirate ship. An unlawful character would
 be less likely to take up an honest career when there are more profitable
 options.
 
+#### Player Relationship
+
+The ```playerRelationship``` attribute describes how much the character likes, or gets
+on with, the player. A low score means they despise the player, while a high score means
+they adore the player.
+
 ### Crew skills attributes
 
 #### Engineering
@@ -202,7 +208,7 @@ the atrtibutes on a table-top role-playing game character sheet. The
 simulated dice rolls.
 
 The ```DiceRoll()``` method rolls four virtual sixteen-sided dice, and returns
-the sum of their results.
+the sum of their results. [Here's a probability table.](https://gist.github.com/1315972)
 
 ```TestRoll()``` performs a dice roll using the method mentioned above, and
 returns a boolean value; true means that the test passed, that the dice result
