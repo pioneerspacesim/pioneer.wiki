@@ -2,7 +2,7 @@ Pioneer is an open source project. As such we don't have a single designer but r
 
 As is common in open source, we operate as a [meritocracy](http://www.apache.org/foundation/how-it-works.html#meritocracy), so when determining the outcome of the discussion those who have made more contributions or have more experience in the area of discussion will have their opinion valued more highly.
 
-This page describes the process by which ideas and discussions are turned it to "official" designs.
+This page describes the process by which ideas and discussions are turned in to "official" designs.
 
 ## Initial discussion
 
