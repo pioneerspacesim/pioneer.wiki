@@ -1,7 +1,7 @@
 A lot of game functionality (for example, several of the mission types) is implemented as script files, written in [Lua](http://www.lua.org).
 The reference for the Lua game API can be browsed at <http://eatenbyagrue.org/f/pioneer/codedoc/files/LuaGame-cpp.html>.
 
-If you want to write new Lua game modules, you should start by reading the [[Lua Module Tutorial]].
+If you want to write new Lua game modules, you should start by reading the [[Lua Module Tutorial]] and the [[Introduction to Mission Scripting]] pages.
 
 This page describes a few basic guidelines to use when designing interfaces to
 expose parts of the game engine to the Lua environment. Remember, these are

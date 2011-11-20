@@ -12,7 +12,6 @@
     * [[Roadmap]]
     * [[Core]]
     * [[Lua Scripting]]
-    * [[Introduction to Mission Scripting]]
     * [[Translations]]
     * [[Content]]
         * [[Modelling]]
