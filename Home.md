@@ -4,4 +4,5 @@ Pioneer is some kind of game thing.
 
 Good pages to look at first:
 
+* [[Design Process]]
 * [[Getting started with development]]
