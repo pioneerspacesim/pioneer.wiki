@@ -1,4 +1,4 @@
-Pioneer is an open source project. As such we don't have a single designer but rather try to design based on the opinions and ideas of our contributor. We don't have any official membership or core group, but instead work towards [rough consensus](http://en.wikipedia.org/wiki/Rough_consensus).
+Pioneer is an open source project. As such we don't have a single designer but rather try to design based on the opinions and ideas of our contributors. We don't have any official membership or core group, but instead work towards [rough consensus](http://en.wikipedia.org/wiki/Rough_consensus).
 
 As is common in open source, we operate as a [meritocracy](http://www.apache.org/foundation/how-it-works.html#meritocracy), so when determining the outcome of the discussion those who have made more contributions or have more experience in the area of discussion will have their opinion valued more highly.
 
