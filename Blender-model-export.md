@@ -45,62 +45,84 @@ If you don't export normals, Pioneer will recalculate them and smoothing informa
 
 ## Using the models
 
-Here is an example ship definition. This model has no animations, landing gear, lights or visible thrusters. See [[Modelling]] for more details on the script format.
+Here is an example ship definition. First we define a "gear" model which can be called and animated as a landing gear submodel.
 
 <pre>
-define_model('demoship', {
+define_model('gear', {
     info = {
         scale = 1.0,
-        lod_pixels = { 10, 50, 70 },
         bounding_radius = 5,
-        materials = { 'default', 'chrome' },
+        lod_pixels = {100},
+        materials = {'default'},
+    },
+    static = function(lod)
+        set_material('default', 0.8,0.8,0.8,1, .3,.3,.3,5, 0,0,0)
+        use_material('default')
+        texture('gear_diff.png')
+        load_obj('gear.obj')
+    end
+})
+
+define_model('natrix', {
+    info = {
+        scale = 3.5,
+        bounding_radius = 40,
+        lod_pixels = {50, 100},
+        materials = {'default'},
         tags = {'ship'},
         ship_defs = {
             {
-                name='Demoship',
-                forward_thrust = -30e5,
-                reverse_thrust = 20e5,
-                up_thrust = 8e5,
-                down_thrust = -8e5,
-                left_thrust = -8e5,
-                right_thrust = 8e5,
-                angular_thrust = 30e5,
-                gun_mounts = 
-                {
-                    { v(0,0.539,0), v(0,0,-1) },
+                name='Natrix',
+                forward_thrust = -6e6,
+                reverse_thrust = 0,
+                up_thrust = 1e6,
+                down_thrust = -1e6,
+                left_thrust = -1e6,
+                right_thrust = 1e6,
+                angular_thrust = 15e6,
+                gun_mounts = {
+                    { v(0.000, 0.000, -9.342), v(0.000, 0.000, -1.000) },
                 },
-                max_cargo = 10,
-                max_missile = 2,
+                max_cargo = 50,
+                max_laser = 1,
+                max_missile = 0,
+                max_cargoscoop = 0,
                 max_fuelscoop = 0,
-                capacity = 10,
-                hull_mass = 10,
-                price = 38000,
-                hyperdrive_class = 1,
+                capacity = 40,
+                hull_mass = 30,
+                price = 50000,
+                hyperdrive_class = 2,
             }
         }
     },
     static = function(lod)
-        set_material('default', .6,.65,.65,1,.5,.5,.5,50)
-        set_material('chrome', .63,.7,.83,1,1.26,1.4,1.66,30)
+        --name, diffuse rgba, spec rgb+intensity, emit rgb
+        set_material('default', 0.8,0.8,0.8,1, .3,.3,.3,5, 0,0,0)
+        use_material('default')
+        texture('hull.png')
+        texture_glow('emit.png')
         if lod == 1 then
-            use_material('default')
-            texture('checker.png')
-            load_obj('demoship-lod1.obj')
-        elseif lod == 2 then
-            use_material('default')
-            texture('checker.png')
-            load_obj('demoship-lod2-body.obj')
-            use_material('chrome')
-            texture(nil)
-            load_obj('demoship-lod2-cockpit.obj')
+            load_obj('lod1.obj')
         else
-            use_material('default')
-            texture('checker.png')
-            load_obj('demoship-lod3-body.obj')
-            use_material('chrome')
-            texture(nil)
-            load_obj('demoship-lod3-cockpit.obj')
+            load_obj('lod2.obj')
         end
+
+        --rear facing thrusters
+        thruster(v(1.300, 0.000, 9.769), v(0.000, 0.000, 1.000), 4.50, true)
+        thruster(v(-1.300, 0.000, 9.769), v(0.000, 0.000, 1.000), 4.50, true)
+
+    end,
+    dynamic = function(lod)
+        --no point in visible gear on lowest lod
+        if lod > 1 then
+            --gear animation. In Blender we have determined that the gear
+            --should be translated 0.5 units downwards.
+            local gearpos = get_animation_position('WHEEL_STATE')
+            call_model('gear', v(0,-0.5 * gearpos,0), v(1,0,0), v(0,1,0), 1.0)
+        end
+
+        --script blinking lights, dynamic equipment submodels etc. here
     end
 })
+
 </pre>
