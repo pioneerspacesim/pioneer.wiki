@@ -17,7 +17,7 @@ Blender's Coordinates are as follows: X is right, Y is forward and Z is up. This
 
 [[/images/Coords.png|alt=Coordinates]]
 
-=== Levels of detail ===
+### Levels of detail
 
 It is important to supply LODs for your model.
 
@@ -27,7 +27,7 @@ Pioneer supports four levels of detail, where LOD4 is the most detailed. LOD1 is
 
 Here we have LOD1 overlapping LOD2.
 
-=== Multiple materials ===
+### Multiple materials
 
 You can only have one material and texture per mesh. If you need multiple materials, you need to split your model into smaller parts and export them separately.
 
@@ -35,7 +35,7 @@ You can only have one material and texture per mesh. If you need multiple materi
 
 Here we separate the cockpit area and export it as a new .obj so it can be given a shiny material.
 
-== Exporting ==
+## Exporting
 
 Select .obj file format when exporting and use the following settings (remember to save the preset).
 
@@ -43,7 +43,7 @@ Select .obj file format when exporting and use the following settings (remember 
 
 If you don't export normals, Pioneer will recalculate them and smoothing information will be lost.
 
-== Using the models ==
+## Using the models
 
 Here is an example ship definition. This model has no animations, landing gear, lights or visible thrusters. See [[Modelling]] for more details on the script format.
 
