@@ -37,12 +37,16 @@ Without an insurance policy, the player is left flying an escape capsule around.
 
 ## Escape capsules that don't contain the player
 
-A player should be able to scoop up an escape capsule.  On scooping, the player should choose whether to keep the occupant captive (becomes 1t slaves, as in Frontier) or to rescue the occupant.  A rescued pilot can be delivered to any spaceport (1t passengers), and on landing will thank the player.  There is a non-zero chance of compensation or faction reputation change.  An additional option is that the rescued party might join the crew, if there is space on board.
+A player should be able to scoop up an escape capsule.  On scooping, the player should choose whether to keep the occupant captive (becomes 1t slaves, as in Frontier) or to rescue the occupant.  A rescued pilot can be delivered to any spaceport, and on landing will thank the player.  There is a non-zero chance of compensation or faction reputation change.  An additional option is that the rescued party might join the crew, if there is space on board.
 
-## Multiple escape pods
+### Multiple escape pods
 
 Large ships may have the capacity for numerous escape pods (perhaps of varying types). As the ship gets damaged, crew may elect to eject in pods. Pods of varying types may accept various numbers of crew (including the player) and may take a certain amount of time to launch - this allows fleeing crew to 'double up'; a pod that is preparing to launch will fill up before crew get into empty pods. It is entirely possible that pods are not left for the player.
 
+### Passengers
+
+Passenger cabins could (or should?) double up as escape capsules.  Perhaps onlt the more expensive ones; this might affect a passenger's willingness to travel with the player's ship, and would certainly affect the player's reputation in the event of catastrophe.
+
 ## Persistent ships / hulks / wrecks
 
-Ejecting may not necessarily destroy the parent ship. Some ships may be towed and reclaimed or redocked with. Perhaps spawn shipwrecks as points of interest in sensible (and risky!) places - asteroid fields, near the event horizon of black holes, etc
+Ejecting does not destroy the parent ship. Some ships may be towed and reclaimed or redocked with and possibly flown. A ship might contonie to operate after the player ejects, if it has a competent crew.
