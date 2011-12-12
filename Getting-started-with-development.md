@@ -30,11 +30,16 @@ Since pioneer is currently only available from the source repository, you also n
 
 You also need git to check the source code out from the repository.
 
-### Ubuntu 10.04 command to install all the requisite libraries
+### Ubuntu commands to install all the requisite libraries
+
+These may work on other versions of Ubuntu, and possibly Debian or their derivatives too.
+
+#### Ubuntu 10.4
 
 `sudo apt-get install libsigc++-2.0-dev libglut3-dev libglew1.5-dev libsdl1.2-dev libvorbis-dev libsdl-image1.2-dev dh-autoreconf git libfreetype6-dev`
 
-This may work on other versions of Ubuntu, and possibly Debian or their derivatives too.
+#### Ubuntu 11.10
+'sudo apt-get install libsigc++-2.0-dev freeglut3-dev libglew1.5-dev libsdl1.2-dev libvorbis-dev libsdl-image1.2-dev dh-autoreconf git libfreetype6-dev'
 
 ### Building it
 
