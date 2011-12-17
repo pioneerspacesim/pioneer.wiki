@@ -1,15 +1,13 @@
+## Pad archive as of 26 Oct 2011 00:56 UTC
 [[piratepad link](http://piratepad.net/nW3HjJQtGt)]
 
-# Pad archive as of 26 Oct 2011 00:56 UTC
+## REQUIREMENTS
 
-Requirements:
 * Support button and key-remapping
 * Support alternative keys for an action (e.g., Joystick Button 1, or Space key)
 * Support trigger and axis actions
 * Detect ambiguities in the mapping set
 * Allow shortcuts that use modifier keys
-
-
 * Group actions into action sets that can be enabled/disabled as a whole
 * Support modal input/input capture (e.g., the key binding options screen needs to be able to capture all input; text entry widgets need to be able to capture text input)
 
