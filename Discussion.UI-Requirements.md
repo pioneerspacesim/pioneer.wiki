@@ -44,3 +44,23 @@ exactly what features we want from our UI. This document attempts to list and
 discuss those requirements.
 
 ## Requirements
+
+
+### Draw to physical screen dimensions
+
+Pioneer currently uses a virtual 800x600 screen for the GUI, which is then
+stretched to the actual window size. This makes things look stretched on
+high-res displays and disproportionate on wide-screen displays.
+
+#### Position by fractional width/height
+
+Following on from this, since UI code cannot know the current dimensions of
+the screen, all positioning should be done by fraction of width/height away
+from an edge.
+
+#### Preserve aspect ratio when scaling
+
+When scaling an image or other region, aspect ratio must be preserved. Scaling
+should not be done naively in both dimensions.
+
+_more to come..._
