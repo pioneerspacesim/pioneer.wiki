@@ -35,10 +35,10 @@ and from there a clear direction on how to proceed with an implementation of
 flexboxes, but one of the main reasons for switching away from a custom UI
 system was to reduce the amount of external code that needed to be developed
 and maintained. Fully understanding libRocket's layout engine could take
-weeks, time perhaps better spent on a different GUI system (Pioneer's own
+weeks, time perhaps better spent on a different UI system (Pioneer's own
 system or a third-party system).
 
-Regardless of whether or not the current Pioneer GUI or libRocket is 
+Regardless of whether or not the current Pioneer UI or libRocket is 
 abandoned, the work on libRocket has been very useful to help us determine
 exactly what features we want from our UI. This document attempts to list and
 discuss those requirements.
@@ -48,9 +48,11 @@ discuss those requirements.
 
 ### Draw to physical screen dimensions
 
-Pioneer currently uses a virtual 800x600 screen for the GUI, which is then
+Pioneer currently uses a virtual 800x600 screen for the UI, which is then
 stretched to the actual window size. This makes things look stretched on
 high-res displays and disproportionate on wide-screen displays.
+
+The UI should use the entire available screen space at native resolution.
 
 #### Position by fractional width/height
 
