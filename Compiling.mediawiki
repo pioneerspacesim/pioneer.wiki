@@ -67,7 +67,7 @@ First, check the [http://mingw-cross-env.nongnu.org/#requirements requirements p
 
 === Downloading mingw-cross-env ===
 
-You might try either the [http://mingw-cross-env.nongnu.org/#latest-release latest release] of mingw-cross-env or the [http://mingw-cross-env.nongnu.org/#latest-release current development version]. The former is more likely to be stable, but does have problems with the locations of the packages it downloads being changed since it was released. I recommend you try the current development version first. As detailed at that link, you can retrieve the current development version by doing:
+You might try either the [http://mingw-cross-env.nongnu.org/#latest-release latest release] of mingw-cross-env or the [http://mingw-cross-env.nongnu.org/#development current development version]. The former is more likely to be stable, but does have problems with the locations of the packages it downloads being changed since it was released. I recommend you try the current development version first. As detailed at that link, you can retrieve the current development version by doing:
 
  hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env
 
