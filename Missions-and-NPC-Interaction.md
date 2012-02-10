@@ -25,7 +25,7 @@ immediately become available for other missions to use.
 
 ### Creating characters
 
-Characters are created using the class constructor, ```Character.new()```. This
+Characters are created using the class constructor, ```Character.New()```. This
 returns a character object, complete with a name, gender, face, inherited
 default values and inherited methods. Defaults can be specified by passing a
 table of values as a parameter.
