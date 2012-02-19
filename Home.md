@@ -6,3 +6,5 @@ Good pages to look at first:
 
 * [[Design Process]]
 * [[Getting started with development]]
+
+* [[Game data]] (WIP)
