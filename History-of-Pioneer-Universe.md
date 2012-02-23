@@ -1,5 +1,3 @@
-History of things to come
-
 # Timeline
 Year 2100: Overpopulation issues on Earth, Humans on Mars.
 
@@ -49,7 +47,9 @@ Year 3100:
 
 Year 3200:
 
+
 # Political Entities:
+
 **•	Earth Federation (17 Systems, including 5 stage 1 colonies, 4 stage  2, 2 tributaries and six old worlds)**
 By the time man reached for the stars, Earth was combined under two separate governments.  The first was the United Countries of the West (UCW) and the Asia Communist Party (ACP)  War had ended with these two in control.  They divided up the remaining turf and agreed that as they’d fucked Earth so much they’d stop fighting here and head out into space instead.  UCW already had the moon and a tenuous grip on Mars.  The ACP had a distinct disadvantage, but more ambition and set their sights on IO and Titan.  The moon and mars bases were bringing in steady raw materials allowing UCW to set their sights further out and the Mayflower was launched for the Epsilon Eridani System (it was checked as the best candidate by satellite, telescopes, etc).
 
@@ -105,3 +105,24 @@ o	This one is a bit of a mystery and you’ll find out during play if you ever g
 **•	New Australia**
  
 o	A bunch of ockers that try to make a new aussy paradise (Australia got pretty rooted in the environmental destruction of earth).  However all their attempts to breed platypus, tassy devils and wallabies fail.  Still, onwards and upwards, they do a damn fine job of creat
+
+
+# Famous People of Some Import
+
+## Current President of Solar Federation/earth federation
+
+## Leader of the opposition and future president of the Solar Federation/Earth federation
+
+## Premier of the Confederation of Independent Worlds
+
+## King Tolan Oberon XVI
+
+## Scott Amunsden, A famed explorer, whose deeds include establishing a couple of colonies and a hyperspace trade route and exploring countless systems for mining companies
+
+## Adam Buzzard, CEO of a top notch shipyards
+
+## Habor Operative # 22, the public face of the Habor Corp
+
+## Mace Highstar, a mercenary in the news for all the wrong reasons
+
+## Jeremy Badlands, a journalist with no fear who often gets in trouble for trying to get 'the scoop'
