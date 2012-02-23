@@ -43,7 +43,7 @@ These may work on other versions of Ubuntu, and possibly Debian or their derivat
 
 ### Fedora commands to install all the requisite libraries
 
-These might work on other iFedora verisons, and Redhat-based systems.
+These might work on other Fedora verisons, and Redhat-based systems.
 
 #### Fedora 16
 
