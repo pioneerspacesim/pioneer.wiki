@@ -41,6 +41,14 @@ These may work on other versions of Ubuntu, and possibly Debian or their derivat
 #### Ubuntu 11.10
 `sudo apt-get install libsigc++-2.0-dev freeglut3-dev libglew1.5-dev libsdl1.2-dev libvorbis-dev libsdl-image1.2-dev dh-autoreconf git libfreetype6-dev`
 
+### Fedora commands to install all the requisite libraries
+
+These might work on other iFedora verisons, and Redhat-based systems.
+
+#### Fedora 16
+
+`yum install libtool libsigc++20-devel mesa-libGL-devel mesa-libGLU-devel glew-devel SDL-devel SDL_image-devel freetype-devel libvorbis-devel libpng-devel gcc-c++`
+
 ### Building it
 
 <pre>
