@@ -1,8 +1,8 @@
 ## SOL
 local s = CustomSystem:new('Sol', { 'STAR_G' })	
 :govtype('EARTHDEMOC')	
-:short_desc('The historical birthplace of humankind')	
-:long_desc([[Sol is a fine joint]])
+:short_desc('The birthplace of humankind.  Solar Federation Capital')	
+:long_desc([[The first of the 'old' worlds, Sol has an equivalent amount of history.  World wars, disaspora and Corporate leadership have shaped this system.  Although Earth is still the most populated planet in human space, it has lost its beauty and few outdoor cities remain.  Sol in the capital of the Solar Federation but provides little value beyond its administrative and historical value.  There are a few ore processing plants still active in the outer system and Privateers regularly scoop Jupiter for hydrogen, but there is no manufacturing base.  The government and tourism are the main employers in Sol as most humans consider a pilgrimage to Sol as part of their birthright.  Earth's energy needs are provided through solar collectors near Mercury orbit and magma riders on IO and hydroponics on the moon provide a staple, if boring, food source.]])
 
 ## Epsilon Eridani
 local s = CustomSystem:new('Epsilon Eridani', { 'STAR_K' })	
@@ -13,5 +13,7 @@ local s = CustomSystem:new('Epsilon Eridani', { 'STAR_K' })
 ##Arcturus
 
 Inlocal s = CustomSystem:new('Arcturus', { '??STARG??' })
-:govtype('') <!--Earth Federation or Confederation of Independent Systems or Independent or____?--> :short_desc('') :long_desc([[]])
+:govtype('') <!--Earth Federation or Confederation of Independent Systems or Independent or____?--> 
+:short_desc('') 
+:long_desc([[]])
 
