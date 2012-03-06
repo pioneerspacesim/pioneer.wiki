@@ -9,9 +9,9 @@ local s = CustomSystem:new('Epsilon Eridani', { 'STAR_K' })
 :govtype('CISLIBDEM')	<!-- Confederation -->
 :short_desc('Capital of the Confederation.  First off-earth colony. Industrial world with indigenous life.')	
 :long_desc([[Epsilon Eridani was the first star system beyond Sol to be colonised by humanity. The New Hope colony on the life-bearing planet of the same name was founded in 2279. Mass emigration from Earth in the 27th century drove a population explosion and today Epsilon Eridani counts itself among the most populous of inhabited systems.  Epsilon Eridani declared its freedom against the Solar Federation in 2714 but the coup lasted nine months before Earth restored its power with force.  Freedom was again declared two centuries later.  Through numerous hard fought battles this freedom was secured and the Confederation of Independent Worlds was born, of which Epsilon Eridani was a founding member.
-Today, Epsilon Eridani a thriving centre of industry, cutting-edge technology and tourism.
+Today, Epsilon Eridani a thriving centre of industry, cutting-edge technology and tourism.]])
 
-##Arcturus
+## Arcturus
 
 Inlocal s = CustomSystem:new('Arcturus', { 'STARGIANT' })
 :govtype('') <!--Earth Federation or Confederation of Independent Systems or Independent or____?--> 
