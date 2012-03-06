@@ -1,5 +1,21 @@
+## Earth Federation 
 
-**•	Earth Federation (17 Systems, including 5 stage 1 colonies, 4 stage  2, 2 tributaries and six old worlds)**
+**(17 Systems, including 5 stage 1 colonies, 4 stage  2, 2 tributaries and six old worlds)**
+
+### Member Systems
+
+* Sol (old world)
+* Barnards Star 
+* Tau Ceti (old world)
+* Alpha Centauri/Proxima
+* Arcturus (old world)
+* Wolf 359 (old world)
+* Kapteyn's Star
+* Van Maneens Star System
+* Sigma Draconis
+
+
+### History
 By the time man reached for the stars, Earth was combined under two separate governments.  The first was the United Countries of the West (UCW) and the Asia Communist Party (ACP)  War had ended with these two in control.  They divided up the remaining turf and agreed that as they’d fucked Earth so much they’d stop fighting here and head out into space instead.  UCW already had the moon and a tenuous grip on Mars.  The ACP had a distinct disadvantage, but more ambition and set their sights on IO and Titan.  The moon and mars bases were bringing in steady raw materials allowing UCW to set their sights further out and the Mayflower was launched for the Epsilon Eridani System (it was checked as the best candidate by satellite, telescopes, etc).
 
 The ACP set up on IO and were harvesting the wonderful free energy from the tectonics and volcanoes but then the base was destroyed and its expensive equipment with it.  ACP had put all its egg in this and another basket and without IO were weakened.  Haber Corporation, a planetwide corporation saw the weakness and struck, using force to create a coup on the ACP, taking over the ACP and turning it into a corporate society.  At the same time, Haber in the UCW created disquiet, brought in forces and also caused a coup, uniting the planet for the first time under corporate law.    With the full power of the moon, mars and titan bases, Haber saw all the stars and their wealth as their own.  A massive diaspora occurred over a fifty year period, with generation ships heading out to several systems nearby to set up new colonies.  Those with enough money were able to buy ships to strike out on their own, including an aussie group and the infamous self-titled king Tolan Oberon.
@@ -22,56 +38,61 @@ After months of failed negotiations and discussions, the earth federation sent i
 Fortunately if there has been one lesson in history, its that a subjugated people never lay down to die. . .
 
 
+## Confederation of Independent Worlds 
 
-**•	Confederation of Independent Worlds (eight systems, including 4 stage 1 colonies)**
+**(eight systems, including 4 stage 1 colonies)**
 
-o	War for hope – various battles
+### Member Systems
 
-o	Victory, original member systems
+### History
 
-o	Expansion into space, away from earth, securing its boundaries, ties with other independents
+War for hope – various battles
 
-o	Arts, technology powerhouse
+Victory, original member systems
+
+Expansion into space, away from earth, securing its boundaries, ties with other independents
+
+Arts, technology powerhouse
 
 
-**•	Tolan Kingdom System (single system)**
+## Tolan Kingdom System 
 
+** A single system under totalitarian monarchy rule with a dynasty stretching back six hundred years**
 
-o	This one is a bit of a mystery and you’ll find out during play if you ever go there. . .
+### Member Systems
 
-**•	Haber Corp Combine (group of five systems) **
+* Tolan
+
+### History
+
+This one is a bit of a mystery and you’ll find out during play if you ever go there. . .
+
+## Haber Corp Combine 
+
+** Five closely knit solar systems under corporate rule.  Borders are tightly enforced.
+
+### Membery Systems
+
+* System 1
+* System 2
+* System 3
+* System 4
+* System 5
+
+### History
 
 (The remains of the corp set up a combine of worlds where environmental laws are bunk.  Everything is industry, every town is a company town and people work till they die)
 
-**•	Frozen World**
 
- (the people have adapted to the cold temperatures and keep to themselves, the body heat of off worlders is offputting to them and they are self sufficient anyway)
+## Independents
 
-**•	Anarchy System**
+** These worlds are on the fringe of inhabited space and do not swear allegiance to any other power.  There is no communication or cooperation between these worlds other than through trade.
 
-**•	Communist System**
+### Member worlds
 
-**•	New Australia**
- 
-o	A bunch of ockers that try to make a new aussy paradise (Australia got pretty rooted in the environmental destruction of earth).  However all their attempts to breed platypus, tassy devils and wallabies fail.  Still, onwards and upwards, they do a damn fine job of creat
+* Some Anarchic Systmes
+* A Commie System
+* A frozen world (the people have adapted to the cold temperatures and keep to themselves, the body heat of off worlders is offputting to them and they are self sufficient anyway)
+* everything else!
 
 
-# Famous People of Some Import
-
-** Current President of Solar Federation/earth federation
-
-** Leader of the opposition and future president of the Solar Federation/Earth federation
-
-** Premier of the Confederation of Independent Worlds
-
-** King Tolan Oberon XVI
-
-** Scott Amunsden, A famed explorer, whose deeds include establishing a couple of colonies and a hyperspace trade route and exploring countless systems for mining companies
-
-** Adam Buzzard, CEO of a top notch shipyards
-
-** Habor Operative # 22, the public face of the Habor Corp
-
-** Mace Highstar, a mercenary in the news for all the wrong reasons
-
-** Jeremy Badlands, a journalist with no fear who often gets in trouble for trying to get 'the scoop'
