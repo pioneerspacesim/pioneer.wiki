@@ -1,4 +1,3 @@
-# Timeline
 Year 2100: Overpopulation issues on Earth, Humans on Mars.
 
 Year 2120: Permanent base on Moon established, mining of regolith begins.
