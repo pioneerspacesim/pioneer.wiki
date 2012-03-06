@@ -1,4 +1,3 @@
-# Political Entities:
 
 **•	Earth Federation (17 Systems, including 5 stage 1 colonies, 4 stage  2, 2 tributaries and six old worlds)**
 By the time man reached for the stars, Earth was combined under two separate governments.  The first was the United Countries of the West (UCW) and the Asia Communist Party (ACP)  War had ended with these two in control.  They divided up the remaining turf and agreed that as they’d fucked Earth so much they’d stop fighting here and head out into space instead.  UCW already had the moon and a tenuous grip on Mars.  The ACP had a distinct disadvantage, but more ambition and set their sights on IO and Titan.  The moon and mars bases were bringing in steady raw materials allowing UCW to set their sights further out and the Mayflower was launched for the Epsilon Eridani System (it was checked as the best candidate by satellite, telescopes, etc).
