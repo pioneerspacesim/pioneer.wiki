@@ -29,13 +29,13 @@ While Habor cast its eyes to the heavens, it forgot about the ground it was stan
 Habor’s greed cost it.  Fifty two years after taking control of the planet, Habor was throw out, its board killed or arrested, any surviving loyalists fleeing on the last colony ship to create a new corporate world.
 Earth fell into a mini dark ages, with anarchy prevalent across the globe.  The infrastructure for government was in place, just no one knew what to do with it.  While colonies sprouted on Epsilon Eridani, Arcturus, Tau Ceti, Sirius and more, Earth stagnated.  Finally, after several decades Earth shook itself out of its slumber and created a united Solar Federation encompassing all the habitats of the solar system under a single leader.  Manufacturing resumed, new bases were built, mining companies struck out further for materials, and with all of this came piracy.  The military and police forces were bulked up to combat this growing piracy throughout the solar system.  A radio signal was received from the Epsilon Eridani colony, named 'New Hope'.  They were growing and establishing a manufacturing base.  They had long term plans to act as a springboard for future colonies.  the Solar Federation sent a return signal welcoming the colony to the Solar Federation and expected taxes.  No message was received back.
 
-In 2595 Henry Winkler blew up his laboratory while experimenting with accelerated space.  After three more explosions he deduced he had fonud a way to access hyperspace but the influence of gravity resulted in unfortunately side effects.  Further tests in low earth orbit confirmed his formulae and by the end of the millenia the technology had been commercialised.  Suddenly all of the galaxy was accessible.  Those dissatisfied with life on Earth found refuge in the colonies leading to population explosions.
+In 2595 Henry Winkler blew up his laboratory while experimenting with accelerated space.  After three more explosions he deduced he had fonud a way to access hyperspace but the influence of gravity resulted in unfortunately side effects.  Further tests in low earth orbit confirmed his formulae and by the end of the millenia the technology had been commercialised.  Suddenly all of the galaxy was accessible.  Ships were sent to re-established contact with the generation ship colonies.  The people's languages and nuances had changed over the centuries until they were almost a different race or nationality: like an american visiting australia for the first time.
 
-New colonies began, launched not just from Earth, but the other ‘old’ colonies as they became known.   Contact was re-established with the independent colonies (though in the case of the Tolan Kingdom, their stony silence was taken as a sign they had heard the messages, they just preferred not to respond to them)
+As the Federation had military strength and the colonies did not, they were swept under into the fold as tributaries of the Solar Federation.  Tax was paid, the navy divisions were posted for protection - of civilians and the tax collection.
 
-As the oldest of the ‘old’ colonies, New Hope was also the biggest, and attracted all ex-earth dissenters.  Naturally populace moods changed, radical movements were born and Independence became the biggest talking point at New Hope until finally in 2714 the government was overthrow and the ‘Free Republic’ was established.  
+Those dissatisfied with life on Earth found refuge in these lesser controlled colonies.  New colonies were also settled, launched not just from Earth, but from the other 'old' colonies as they became known.  The colony of New Hope, as the oldest and biggest attracted the ex-Earth dissenters.  Populace moods changed, independence from the 'yoke of Earth' became part of the national identity.  Radical groups were born, riots occured on a regular basis until finally in 2714 the government was overthrown, the local navy ships seized and the 'Free Republic' was established.
 
-After months of failed negotiations and discussions, the earth federation sent in their third fleet and destroyed all resistance, and brought Epsilon Eridani back into the fold.  The third fleet relocated to Ep-Er and established bases on the planet to keep the peace.  
+After months of failed negotiations and discussions, the Federation sent in their third fleet and destroyed all resistance, and brought Epsilon Eridani back into the fold.  The third fleet relocated to Ep-Er and established bases on the planet to maintain the peace.  
 
 Fortunately if there has been one lesson in history, its that a subjugated people never lay down to die. . .
 
@@ -45,6 +45,8 @@ Fortunately if there has been one lesson in history, its that a subjugated peopl
 **(eight systems, including 4 stage 1 colonies)**
 
 ### Member Systems
+*Epsilon Eridani (Captial)
+*
 
 ### History
 
