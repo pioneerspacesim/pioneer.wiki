@@ -1,4 +1,4 @@
-## Earth Federation 
+## Solar Federation 
 
 **(17 Systems, including 5 stage 1 colonies, 4 stage  2, 2 tributaries and six old worlds)**
 
@@ -14,6 +14,7 @@
 * Van Maneens Star System
 * Sigma Draconis
 *Giliese 406
+*61 Cygni
 
 ### History
 By the time man reached for the stars, Earth was combined under two separate governments.  The third world war, fought for control over dwindly resources, left the Earth controlled by the United Countries of the West (UCW) and the Asia Communist Party (ACP).  For fears of ending civilisation completely the two groups to end war on Earth.  But space was another matter entirely.  The UCW already controlled the moon and had a tenuous grip on Mars.  The ACP was at a distinct disadvantage, but they had more ambition and set their sights on IO and Titan.  The moon and mars bases were bringing in steady raw materials allowing the UCW to set their sights further out.  Epsilon Eridani was determined to have the best candidate planet for a human colony and in 2259 the first of the generation ships, the  _Earth's Pride_ was launched.
@@ -46,9 +47,22 @@ Fortunately if there has been one lesson in history, its that a subjugated peopl
 
 ### Member Systems
 *Epsilon Eridani (Captial)
-*
+*Ross 128
+
 
 ### History
+
+The seed of the confederation of independent Worlds was laid in 2715 when the Solar Federation's navy brutually crushed the Free republic independence with orbital bombardment of city and captured military base alike.  A puppet government was established, but within the corridors of this manchurian state the dream of independence lived on.  The lesson had been learnt however: freedom had to be earnt, through blood, and tears, and eternal vigilance.
+
+While the military kept a steel gauntlet pressed on New Hope, the peripheral bases in the Epsilon Eridani began to evolve in secret.  Small scale shipyards popped up producing 'commercial' units that were armed with weaponry smuggled in from neighbouring colonies.  The collusion grew and Ross 128, another tributary but one watched far less vigourously, became a critical member of the Independent Alliance.
+
+Cregar Phillips of New Hope and Miles Antwerp of the Schuster Colony in Ross 128, leaders of this new Alliance knew that vigilance was their greatest need.  To create a force strong enough to oppose the Solar Federation, they had to ensure that the Federation learnt nothing about their plans.  Slowly their work began to yield results.  Youth camps were used to disguise soldier training; the shipyards produced ships designed for commerce but armed and armoured, other colonies began to lend support, weapons, ships, personnel.  Pilot training occured deep in the oort cloud away from Federation sensors.
+
+Finally in 2723 with ships, men (and women), patriotism and the unofficial support of six solar systems, Cregar Phillips put initiated the War of New hope.  He broadcast throughout the Epsilon Eridani system a reading from George Washington's 1776 declaration of independence.  He then went on to add that Epsilon Eridani would follow in their forebearers steps and no longer live under the gauntlet of Federation oppression and they would fight and give their lives for their freedom.  At the same time his green but eager forces attacked the Federation's third fleet at its various bases throughout the system.  This was to start two years of bloody warfare that would end with both sides on the ropes licking their wounds and a stalemate resulting in the formation of the Confederation of Independent Worlds
+
+put into operation arguable the biggest declaration of independence sinc
+
+
 
 War for hope – various battles
 
