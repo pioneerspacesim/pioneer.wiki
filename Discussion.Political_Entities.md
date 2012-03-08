@@ -16,6 +16,19 @@
 *Giliese 406
 *61 Cygni
 
+### Expansion Rules/Conditions
+System of Origin: Sol
+Expansion shape: outward in all quadrants except toward Epsilon Eridani
+Mood: aggressive
+Policy: Pre War of Hope, conquer and take over independents.  After War of Hope and War seen as very unpopular back home, policy changes to:
+Cloak and Dagger: Solar Federation doesn't officially worry about all the independents out there.  Unofficialy, it wants to rule everyone.  Operatives (incl freelance) to create instability in independents so Solar Fed can swoop in as the hero to bring back order, or supply resources and worm its way into control
+Systems interested in: Anything that is already colonised, any system with abundant resources ready for mining
+Systems not interested in: empty systems, flare stars.
+Technology Rating: 12 (on old elite scale): Can colonise airless rocks and will do so if it deemed appropriate.  Can also do low level terraforming of suitable planets to be more friendly for human life.  Can do full terraforming but only if a planet if super special.
+Specials: from earth's ravaged environment past comes a wealth of environmental groups who like to set up enclaves in distant systems for whatever flora/fauna is of interest to them.
+
+
+
 ### History
 By the time man reached for the stars, Earth was combined under two separate governments.  The third world war, fought for control over dwindly resources, left the Earth controlled by the United Countries of the West (UCW) and the Asia Communist Party (ACP).  For fears of ending civilisation completely the two groups to end war on Earth.  But space was another matter entirely.  The UCW already controlled the moon and had a tenuous grip on Mars.  The ACP was at a distinct disadvantage, but they had more ambition and set their sights on IO and Titan.  The moon and mars bases were bringing in steady raw materials allowing the UCW to set their sights further out.  Epsilon Eridani was determined to have the best candidate planet for a human colony and in 2259 the first of the generation ships, the  _Earth's Pride_ was launched.
 
@@ -49,6 +62,17 @@ Fortunately if there has been one lesson in history, its that a subjugated peopl
 *Epsilon Eridani (Captial)
 *Ross 128
 
+### Expansion Rules/Conditions
+System of Origin: Epsilon Eridani
+Expansion shape: ellipsoidal away from Sol (to minimise the front they have to defend)
+Mood: Aggressive.  Eternal Vigilance is the call card of the CIW and they know that they need people and money if they are keep their independence from the Solar Federation, so they expand to grow the people and the money they need.
+Policy: Post War of Hope the policy is to create as many colonies as possible but only away from Sol.
+Systems interested in: Systems with earth-clone planets or anything close to it.  They don't have the money and resources for underground habitats or terraforming.  They need planets that are ready or almost ready to move straight onto.  Empty systems are excellent for training grounds or secret experiments.  Space stations created in the barycentre of empty system binary pairs are well protected and hidden and good for a bunch of things.
+Systems not interested in: Systems with many rocky or gaseous worlds, worlds that the Solar federation would go after.
+Technology Rating: 8 (on old elite scale): Can create basic space stations and do low level terraforming of suitable planets to be more friendly for human life.  No full terraforming, limited Self contained habitats.
+Specials: There are those that saviour a hard earned righteous victory and there are those that believe the war is never over.  Some divisions within the CIW believe they will never be safe until the Solar Federation is destroyed and some colonies will be established by these people with that militaristic mindset.
+
+
 
 ### History
 
@@ -81,6 +105,16 @@ Arts, technology powerhouse
 
 * Tolan
 
+System of Origin: Epsilon Eridani
+Expansion shape: ellipsoidal away from Sol (to minimise the front they have to defend)
+Mood: Aggressive.  Eternal Vigilance is the call card of the CIW and they know that they need people and money if they are keep their independence from the Solar Federation, so they expand to grow the people and the money they need.
+Policy: Post War of Hope the policy is to create as many colonies as possible but only away from Sol.
+Systems interested in: Systems with earth-clone planets or anything close to it.  They don't have the money and resources for underground habitats or terraforming.  They need planets that are ready or almost ready to move straight onto.  Empty systems are excellent for training grounds or secret experiments.  Space stations created in the barycentre of empty system binary pairs are well protected and hidden and good for a bunch of things.
+Systems not interested in: Systems with many rocky or gaseous worlds, worlds that the Solar federation would go after.
+Technology Rating: 8 (on old elite scale): Can create basic space stations and do low level terraforming of suitable planets to be more friendly for human life.  No full terraforming, limited Self contained habitats.
+Specials: There are those that saviour a hard earned righteous victory and there are those that believe the war is never over.  Some divisions within the CIW believe they will never be safe until the Solar Federation is destroyed and some colonies will be established by these people with that militaristic mindset.
+
+
 ### History
 
 This one is a bit of a mystery and you’ll find out during play if you ever go there. . .
@@ -96,6 +130,17 @@ This one is a bit of a mystery and you’ll find out during play if you ever go 
 * System 3
 * System 4
 * System 5
+
+System of Origin: Epsilon Eridani
+Expansion shape: ellipsoidal away from Sol (to minimise the front they have to defend)
+Mood: Aggressive.  Eternal Vigilance is the call card of the CIW and they know that they need people and money if they are keep their independence from the Solar Federation, so they expand to grow the people and the money they need.
+Policy: Post War of Hope the policy is to create as many colonies as possible but only away from Sol.
+Systems interested in: Systems with earth-clone planets or anything close to it.  They don't have the money and resources for underground habitats or terraforming.  They need planets that are ready or almost ready to move straight onto.  Empty systems are excellent for training grounds or secret experiments.  Space stations created in the barycentre of empty system binary pairs are well protected and hidden and good for a bunch of things.
+Systems not interested in: Systems with many rocky or gaseous worlds, worlds that the Solar federation would go after.
+Technology Rating: 8 (on old elite scale): Can create basic space stations and do low level terraforming of suitable planets to be more friendly for human life.  No full terraforming, limited Self contained habitats.
+Specials: There are those that saviour a hard earned righteous victory and there are those that believe the war is never over.  Some divisions within the CIW believe they will never be safe until the Solar Federation is destroyed and some colonies will be established by these people with that militaristic mindset.
+
+
 
 ### History
 
@@ -114,3 +159,11 @@ This one is a bit of a mystery and you’ll find out during play if you ever go 
 * everything else!
 
 
+System of Origin: Epsilon Eridani
+Expansion shape: ellipsoidal away from Sol (to minimise the front they have to defend)
+Mood: Aggressive.  Eternal Vigilance is the call card of the CIW and they know that they need people and money if they are keep their independence from the Solar Federation, so they expand to grow the people and the money they need.
+Policy: Post War of Hope the policy is to create as many colonies as possible but only away from Sol.
+Systems interested in: Systems with earth-clone planets or anything close to it.  They don't have the money and resources for underground habitats or terraforming.  They need planets that are ready or almost ready to move straight onto.  Empty systems are excellent for training grounds or secret experiments.  Space stations created in the barycentre of empty system binary pairs are well protected and hidden and good for a bunch of things.
+Systems not interested in: Systems with many rocky or gaseous worlds, worlds that the Solar federation would go after.
+Technology Rating: 8 (on old elite scale): Can create basic space stations and do low level terraforming of suitable planets to be more friendly for human life.  No full terraforming, limited Self contained habitats.
+Specials: There are those that saviour a hard earned righteous victory and there are those that believe the war is never over.  Some divisions within the CIW believe they will never be safe until the Solar Federation is destroyed and some colonies will be established by these people with that militaristic mindset.
