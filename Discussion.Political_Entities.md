@@ -13,8 +13,8 @@
 * Kapteyn's Star
 * Van Maneens Star System
 * Sigma Draconis
-*Giliese 406
-*61 Cygni
+* Giliese 406
+* 61 Cygni
 
 ### Expansion Rules/Conditions
 System of Origin: Sol
@@ -117,13 +117,22 @@ Today, the CIW is a young and growing political unit with a strong public voice 
 
 * Tolan
 
-System of Origin: Tolar
+### Expansion Rules/Conditions
+
+System of Origin: Tolan
+
 Expansion shape: No Expansion
+
 Mood: isolationist.
+
 Policy: Borders are guarded jealousy.  traders are allowed from outside but are to have minimum contact with locals.  To leave the starport and enter a city requires siginificant paperwork.  anyone caught landing anywhere but the starport will be shot down on sight.
+
 Systems interested in: None
+
 Systems not interested in: None
-Technology Rating: 2 (on old elite scale): Mainly an agragrian society but enough know how to populate the entire system with bases, outposts, trading stations etc.  A very full system!
+
+Technology Rating: 5 (on old elite scale): Mainly an agragrian society but enough know how to populate the entire system with bases, outposts, trading stations etc.  A very full system!
+
 Specials: N/A
 
 ### History
@@ -136,26 +145,44 @@ Not much is known about the history of the Tolan Kingdom.  Tolan Oberon and his 
 
 ### Membery Systems
 
-* System 1
-* System 2
-* System 3
-* System 4
-* System 5
+* Haber
+* Honnete
+* Mercantilism
+* Industrialism
+* Monetarism
+* Keyneiasm (System Destroyed)
 
-System of Origin: Epsilon Eridani
-Expansion shape: ellipsoidal away from Sol (to minimise the front they have to defend)
-Mood: Aggressive.  Eternal Vigilance is the call card of the CIW and they know that they need people and money if they are keep their independence from the Solar Federation, so they expand to grow the people and the money they need.
-Policy: Post War of Hope the policy is to create as many colonies as possible but only away from Sol.
-Systems interested in: Systems with earth-clone planets or anything close to it.  They don't have the money and resources for underground habitats or terraforming.  They need planets that are ready or almost ready to move straight onto.  Empty systems are excellent for training grounds or secret experiments.  Space stations created in the barycentre of empty system binary pairs are well protected and hidden and good for a bunch of things.
-Systems not interested in: Systems with many rocky or gaseous worlds, worlds that the Solar federation would go after.
-Technology Rating: 8 (on old elite scale): Can create basic space stations and do low level terraforming of suitable planets to be more friendly for human life.  No full terraforming, limited Self contained habitats.
-Specials: There are those that saviour a hard earned righteous victory and there are those that believe the war is never over.  Some divisions within the CIW believe they will never be safe until the Solar Federation is destroyed and some colonies will be established by these people with that militaristic mindset.
+### Expansion Rules/Conditions
 
+System of Origin: Haber
+
+Expansion shape: spherical
+
+Mood: Initially it was constant Once they had amassed five systems they began to push against other colonised systems (Independents, Solar Federation).  Expansion then stopped and they looked at internal growth.
+
+Systems interested in: Anything with raw material, preferably those with lots of gas giants and rocky plantes with minerals in them.
+
+Systems not interested in: Not so interested in oxygen worlds.  Not interested in good living conditions for their people, they just want productivity.
+
+Specials: N/A
 
 
 ### History
 
-(The remains of the corp set up a combine of worlds where environmental laws are bunk.  Everything is industry, every town is a company town and people work till they die)
+The Corporate rulers that fled Earth at the collapse of Haber set off in the last of the colonial generation ships.  They found a sextuple system filled with ore laden asteroids and planetoids and a single earth-clone planet.  They landed and name the planet Haber 1.  they immediately set about re-creating what had been lost.  With no environmental laws, no other interests and a people with no choice but to follow instruction, the Haber corporation quickly rebuilt and spread throughout the solar system.  
+
+Every town was a company town; every planet was a company planet.  Quietly and quickly every nook and cranny of the Haber system filled with ore processing plants, smelters, manufacturing facilities and overworked and underpaid workers living in squallid conditions.   It wasn't for another five hundred years when hyperspace equipped ships broke the Haber borders for the first time that thought had to go to the wider galaxy: They weren't alone and others would come.
+
+Quickly the Haber Corporation reformed their police system into Naval might to defend themselves.  settlement ships launched in all directions hoping to claim as much land as possible.  But the Corporation had started the space race late and many nearby systems had already been claimed.  In some instances the Corporation backed off; in some instances they killed and pilaged and claimed the land for themselves.  Some empty systems were colonised.
+
+Word of Habers atrocities came to light in the Solar Federation, who sent a fleet to ascertain what had happened.  Although no fighting eventuated, tensions were tight on both sides and negotiations resulted in the Haber Accord, where the corporation agreed to halt all expansion into space, retaining its six systems. . . until perhaps one day when they were strong enough to defeat the Solar Federation.
+
+This day came at the end of the War for Hope.  Haber had been building military power and when the Solar Federation lost its last fleet to the rag-tag CIW, Haber struck.
+
+Although initially effective, Haber's military proved inept with unmotivated officers with little training, regimented (corporate thinking) and cheap equipment that often broke down.  The Solar Federation, still under a war economy, were able to rebuild and counterattack.  This culmunated in the complete and utter destruction of all inhabitation of the Keyneiasm solar system.  With the threat of total destruction Haber yielded, signed a new agreement to retain their remaining five systems and pay substantial reparations. 
+
+Today a state of unease continues around the untrustworthiness of Haber, while those at Haber hold onto their anger at the embarrassment and dream of the day when the Solar Federation can be toppled.  Otherwise they continue along in their own corner of space doing what they have always done.  Working conditions are poor and people begin their working life at the age of 8 and continue until they die.  Few if any people earn enough to buy their freedom and acquire transport out of the system.  With the lack of environmental controls, fresh food, liquid water and other necesseties of life fetch a high price.  any privateer wishing to land at a Haber Corp starport must verify they have foodstuffs in their cargo bay.
+
 
 
 ## Independents
@@ -170,11 +197,15 @@ Specials: There are those that saviour a hard earned righteous victory and there
 * everything else!
 
 
-System of Origin: Epsilon Eridani
-Expansion shape: ellipsoidal away from Sol (to minimise the front they have to defend)
-Mood: Aggressive.  Eternal Vigilance is the call card of the CIW and they know that they need people and money if they are keep their independence from the Solar Federation, so they expand to grow the people and the money they need.
-Policy: Post War of Hope the policy is to create as many colonies as possible but only away from Sol.
-Systems interested in: Systems with earth-clone planets or anything close to it.  They don't have the money and resources for underground habitats or terraforming.  They need planets that are ready or almost ready to move straight onto.  Empty systems are excellent for training grounds or secret experiments.  Space stations created in the barycentre of empty system binary pairs are well protected and hidden and good for a bunch of things.
-Systems not interested in: Systems with many rocky or gaseous worlds, worlds that the Solar federation would go after.
-Technology Rating: 8 (on old elite scale): Can create basic space stations and do low level terraforming of suitable planets to be more friendly for human life.  No full terraforming, limited Self contained habitats.
-Specials: There are those that saviour a hard earned righteous victory and there are those that believe the war is never over.  Some divisions within the CIW believe they will never be safe until the Solar Federation is destroyed and some colonies will be established by these people with that militaristic mindset.
+System of Origin: Several points of origin
+
+Expansion shape: String, to connect all the origin systems
+
+Mood: casual, laidback, slow
+
+Policy: Colonisation is a result of individual missions, people wishing to strike out on their own.  No government controls of affects the decisions of these individuals.
+
+Systems interested in: Anything.  Those that live on the edge of known space are a hard bunch and they'll take what they can get.
+Systems not interested in: N/A
+
+Specials: Communists, Religious Groups, Feudal Societies, Multi Governments, Anarchists
