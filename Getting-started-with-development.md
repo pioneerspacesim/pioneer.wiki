@@ -55,7 +55,6 @@ These might work on other Fedora verisons, and Redhat-based systems.
 ./bootstrap
 ./configure
 make
-ln -s ../data ./src/data
 </pre>
 
 Currently Pioneer runs from where it is built, and doesn't require (or work with) '''make install'''. To run it:
