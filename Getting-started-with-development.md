@@ -6,7 +6,7 @@ Pioneer is managed using Git, and is stored here on [Github](http://github.com/)
 
 This will get you on the "master" branch, which is where new code is merged. This is the latest and greatest development and is quite unstable. To build a specific alpha, you need to checkout the appropriate release tag:
 
-`git checkout alpha9`
+`git checkout alpha20`
 
 ## Compiling Pioneer on Windows
 
