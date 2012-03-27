@@ -1,4 +1,4 @@
-
+# Story
 # Solar Federation
 
 (17 Systems, including 5 stage 1 colonies, 4 stage 2, 2 tributaries and six old worlds)
@@ -79,6 +79,12 @@ Fortunately if there has been one lesson in history, its that a subjugated peopl
 
 The War for Hope as it became known was a gruesome affair that left the Solar Federation an an impass
 
+## Short Description (Capital System)
+'The birthplace of humankind. Solar Federation Capital'
+
+## Long Description
+
+The original 'Old' World, Sol has been shaped by war, diaspora and corporate leadership and has left an equivalent mark on the human psyche. Although Earth is still the most populated planet in human space it has lost its beauty and few outdoor cities remain. Sol is little more than an administrative capital with little industry remaining, though Privateers still regularly scoop Jupiter for hydrogen. Most humans endeavour to make the pilgrimage to Sol once in their life, but its the ageing Magma Riders of IO and Solar Collectors near Mercury that are the main tourism drawcards.  Hydroponics on the moon provide a staple, if boring, food source.
 
 
 
@@ -145,6 +151,17 @@ There was never any official cessation of hostilities. Rather the Solar Federati
 The rapid expansion policy would net results centuries down the track, which didn't help with their vulnerabilities straight away, so diplomats were sent to neighbouring independent colonies, trying to get them to join the CIW and collaborate. Some independents saw the aggression of the Solar Federation and agreed they would be stronger together. Some wished to retain independence but were happy to engage in trade and resource agreements. Others craved freedom above all other needs and spurred the CIW.
 
 Today, the CIW is a young and growing political unit with a strong public voice that is anti-control. The government of the CIW is therefore quite a flexible and free system with few trade rules. No commodoties are illegal and the police force is lenient to anything other than piracy and murder.
+
+## Short Description
+
+'Capital of the Confederation. Industrial world with indigenous life.'
+
+## Long Description
+
+Epsilon Eridani was the first star system beyond Sol to be colonised by humanity. 	The New Hope colony on the planet of the same name was founded in 2279. Mass emigration from Earth in the 27th century drove a population explosion which ultimately let to Epsilon Eridani declaring its freedom against the Solar Federation in 2714. After eight years, one failed coup and numerous hard fought battles, freedom was secured at the Battle of Pritchard's Run and the Confederation of Independent Worlds was born. Today, Epsilon Eridani is a thriving centre of industry with relaxed trade laws and has one of the largest population of all inhabited systems.
+
+
+
 
 
 # Haber Corporation#
