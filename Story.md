@@ -1,5 +1,7 @@
 # Story
-# Solar Federation
+
+
+## Solar Federation
 
 (17 Systems, including 5 stage 1 colonies, 4 stage 2, 2 tributaries and six old worlds)
 
