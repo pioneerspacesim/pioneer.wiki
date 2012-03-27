@@ -1,3 +1,4 @@
+
 # Solar Federation
 
 (17 Systems, including 5 stage 1 colonies, 4 stage 2, 2 tributaries and six old worlds)
@@ -199,6 +200,14 @@ This day came at the end of the War for Hope. Haber had been building military p
 Although initially effective, Haber's military proved inept with unmotivated officers with little training, regimented (corporate thinking) and cheap equipment that often broke down. The Solar Federation, still under a war economy, were able to rebuild and counterattack. This culmunated in the complete and utter destruction of all inhabitation of the Keyneiasm solar system. With the threat of total destruction Haber yielded, signed a new agreement to retain their remaining five systems and pay substantial reparations. 
 
 Today a state of unease continues around the untrustworthiness of Haber, while those at Haber hold onto their anger at the embarrassment and dream of the day when the Solar Federation can be toppled. Otherwise they continue along in their own corner of space doing what they have always done. Working conditions are poor and people begin their working life at the age of 8 and continue until they die. Few if any people earn enough to buy their freedom and acquire transport out of the system. With the lack of environmental controls, fresh food, liquid water and other necesseties of life fetch a high price. any privateer wishing to land at a Haber Corp starport must verify they have foodstuffs in their cargo bay.
+
+## Short Description (Capital System)
+'Centre of Corporate Space. Heavy Mining and Industry'
+
+## Long Description (Capital System)
+The remnants of Haber Corp that fled Earth arrived here in 2415 and immediately began recreating what they had lost.
+With no environmental laws the Haber corporation quickly rebuilt and spread throughout the surrounding systems, mining planets bare and leaving pollution in its wake.  Haber attempted to destroy the Solar Federation after the War for Hope was lost, but were quickly routed by highly trained Earth forces.  The Haber Accord of 2789 enforced a maximum of five corporate systems.  Today, Haber continues to be a big supplier of raw materials and finished goods.  Working conditions are poor and foodstuffs and water are precious commodoties.  Any privateer wishing to land at a Haber Corp starport must verify they have foodstuffs in their cargo bay before landing.
+
 
 
 #Tolan Kingdom#
