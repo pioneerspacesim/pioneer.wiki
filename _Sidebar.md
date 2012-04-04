@@ -11,7 +11,8 @@
     * [[Development Model]]
     * [[Roadmap]]
     * [[Core]]
-    * [[Lua Scripting]]
+    * [[Introduction to Mission Scripting]]
+    * [[Lua Scripting]] (dev)
     * [[Translations]]
     * [[Content]]
         * [[Modelling]]
