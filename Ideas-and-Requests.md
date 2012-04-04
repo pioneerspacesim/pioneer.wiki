@@ -3,5 +3,6 @@ The following page describes gameplay and design ideas, more extensively than a 
 * [[Crew|Idea.Crew]]
 * [[Escape capsules|Idea.Escape capsules]]
 * [[Space-only ships|Idea.Space-only ships]]
+* [[Power use in ships|Idea.Power-use-in-ships]]
 * [[Network features|Idea.Network features]]
 * [[Fuel|Idea.Fuel]]
