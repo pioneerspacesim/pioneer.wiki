@@ -47,6 +47,7 @@ I'll click through the links and think a bit more and hopefully provide a better
 
 That ended up longer than I expected. Blame my morning coffee and toast that I was consuming while I wrote this - it obviously got me progressively more buzzed as I typed! I'll think a bit more about what you wrote today, and you pick this apart. Cheers!
 
+## Re: City terrain blending
 **@Ae:**
 
 > **Fluffyfreak wrote:**
