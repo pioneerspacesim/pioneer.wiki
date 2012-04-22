@@ -4,7 +4,7 @@ There has been some work done on algorithms for generating small maps (cylindric
 
 ***
  
-> / or generates it using the same inputs, and uses it as a basis to generate its own **"local" heightmap**.
+> or generates it using the same inputs, and uses it as a basis to generate its own **"local" heightmap**.
 
 The issue with precomputing heightmaps is that if you allow for local variation (down to city block level) and have massive urban sprawl (like the common in the USA) let alone an entire city planet it requires a vast map
 
