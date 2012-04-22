@@ -1,7 +1,6 @@
 > "What I suggest is that the city has some extra data in the form of an inner and outer limit used later on. When the city is define it **first harvests some low-resolution data** from the terrain 
 
 There has been some work done on algorithms for generating small maps (cylindrical projections) of each planet (hopefully with a way to get terrain type from the get height function as an integer), to be used for a lot of things, including city selection/positioning. It is awaiting some way to visualise it, so it can be developed further (probably after the GUI).
-
 ***
  
 > or generates it using the same inputs, and uses it as a basis to generate its own **"local" heightmap**.
