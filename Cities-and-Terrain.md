@@ -11,7 +11,7 @@ The issue with precomputing heightmaps is that if you allow for local variation 
 
 * This is both a space and cpu time intensive exercise.
 
-* For instance 30 mb moon map only had points 1.2 km apart and the moon has a fraction of a planet's surface area. 
+* For instance 30 mb moon map only had points 1.2 km apart (storing only 16 bit integers as data) and the moon has a fraction of a planet's surface area. 
 
 A solution is to use small texture fragments containing height/colour data as needed (along with tables containing building/infrastructure geometry positioning) used fractaly with the assistance of algorithms controlling which textures and how they are used.
 
