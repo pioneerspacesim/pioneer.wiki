@@ -1,8 +1,10 @@
+> **Fluffyfreak wrote:**
 > "What I suggest is that the city has some extra data in the form of an inner and outer limit used later on. When the city is define it **first harvests some low-resolution data** from the terrain 
 
 There has been some work done on algorithms for generating small maps (cylindrical projections) of each planet (hopefully with a way to get terrain type from the get height function as an integer), to be used for a lot of things, including city selection/positioning. It is awaiting some way to visualise it, so it can be developed further (probably after the GUI).
 ***
- 
+
+> **Fluffyfreak wrote:** 
 > or generates it using the same inputs, and uses it as a basis to generate its own **"local" heightmap**.
 
 The issue with precomputing heightmaps is that if you allow for local variation (down to city block level) and have massive urban sprawl (like the common in the USA) let alone an entire city planet it requires a vast map
@@ -16,6 +18,7 @@ A solution is to use small texture fragments containing height/colour data as ne
 
 ***
 
+> **Fluffyfreak wrote:**
 
 > That heightmap only affects the terrain nodes that touch it rather than the whole planet but when it does the terrain node is affected in one of two ways.
 
@@ -42,17 +45,19 @@ This is essentially how the region based terrain control system I outlined [here
 
 ***
 
+> **Fluffyfreak wrote:**
 > This way we could control the local city environment using more appropriate/simpler algorithms and avoid situations caused by the terrain changing resolution & height beneath them.
 
 The changing of height with time is purely due to the lodding code:). The cities would need higher res geometry generated near them, either separately or using some type of preferential patch division.
 
+> **Fluffyfreak wrote:**
 > One algorithm might be a Voronoi diagram (http://en.wikipedia.org/wiki/Voronoi_diagram) representation to preserve large flat areas but still have some larger stepped change in heights. Another one, interactive too (http://mbostock.github.com/d3/ex/voronoi.html)
 
 It's also possible to do something like round to the nearest 40m height if within city boundaries and, if within 3 meters of a 40m boundary, interpolate with noise added to get a smooth natural looking transition.
 
 
 ***
-
+> **RobN wrote:**
 > I want to "grow" cities that follow the terrain so they look a bit more organic. The algorithm I settled on for an initial test (but never implemented) was to give each building an amount of population that it consumed, and then right at the start determine the population of the city. Then we walk out from a point or set of points (eg the starport) in all eight directions, looking at the terrain around it. If the terrain is too steep, is water, already has a building, etc we don't go that direction. We place buildings at all remain points and then recursively walk out to each building we placed and do it again. Each time a building is placed, we consume its amount of population from the total, and stop when we run out. This should create cities with a heavy central area and thinning out the further out you go. It should also follow ridges, rivers, etc in a "natural" way.
 
 * Growing cities either in time or evolving along terrain boundaries iteratively (feedback based algorithms) is usually done in games where the size of the city is small and has limited detail. The main issue here is time required. This is the reason why pioneer can't 'grow' rivers or simulate erosion, as is done with photo-realistic terrain generators like Vue or Terragen, which have no time constraints. 
