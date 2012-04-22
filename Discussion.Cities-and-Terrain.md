@@ -59,11 +59,13 @@ There has been some work done on algorithms for generating small maps (cylindric
 > **Fluffyfreak wrote:** 
 > or generates it using the same inputs, and uses it as a basis to generate its own **"local" heightmap**.
 
-The issue with precomputing heightmaps is that if you allow for local variation (down to city block level) and have massive urban sprawl (like the common in the USA) let alone an entire city planet it requires a vast map
+The issue with precomputing heightmaps is that, if you allow for local variation (down to city block level) and have massive urban sprawl (like the common in the USA) let alone an entire city planet, it requires a vast map.
 
 * This is both a space and cpu time intensive exercise.
 
-* For instance 30 mb moon map only had points 1.2 km apart (storing only 16 bit integers as data) and the moon has a fraction of a planet's surface area. 
+* For instance the 30 mb moon map only had points 1.2 km apart (so ~1 sq km blocks) (storing only 16 bit integers as data) and the moon has a radius of 0.273 of Earth's giving about 07% of the surface area. A 300 mb map would be needed just for simple 1sq km height variation. 
+
+* (If you then add in actual surface details depicting artificial city infrastructure, maps of parameters needed to position buildings/select between styles etc. with variation down to city blocks then straightforward pre-computation of everything becomes impossible, even in theory, due to lack of memory.)
 
 A solution is to use small texture fragments containing height/colour data as needed (along with tables containing building/infrastructure geometry positioning) used fractaly with the assistance of algorithms controlling which textures and how they are used.
 
