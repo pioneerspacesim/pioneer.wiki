@@ -1,6 +1,6 @@
 [[piratepad link](http://piratepad.net/2vawfs5c1l)]
 
-# Pad Archive as of 26 Oct 2011 00:50 UTC
+# Pad Archive as of 21 Feb 2012 
 
 History and Current state of dev
 (this section serves as a faq, for newcomers) may as well complete it too..
@@ -21,12 +21,14 @@ Plans now are to have a more complete game, for example including, potentially, 
 
  Tomm took a semi-retirement while busy with other matters and handed dev to John
 
-Because  development had worked with contributors working independently and adding in features they deemed were safe (often frontier based), with Tomm acting as the hub, via email and voice on the forums things slowed down.
+Because development had worked with contributors working independently and adding in features they deemed were safe (often frontier based), with Tomm acting as the hub, via email and voice on the forums things slowed down.
 
 Rob joined dev and created an IRC channel, which others slowly joined including new contributors due to visibility on freenode.
 
 Work continued on engine mechanics in a way that was very safe and likely to meet Tomms approval (more collaboratively than before).
+Day to day development/organisation issues were coordinated/resolved using github.
 
+Consideration of -resolving- design (gaming,art, code) philosophy, governance, longterm technical choices in longterm/larger scale started (only started) in September as project reached a larger mass.
 
 
 Current state
@@ -37,24 +39,82 @@ Project has largely crept up on the internet without much, if anything, in the w
 
 There is no roadmap as yet. 
 
+There is no formal vision statement, as yet.
 
+No large scope issues' governance model exists (e.g. department leads). day-to-day/interim model exists.
 
 
 The spirit of pioneer and it's inspiration by the procedural spirit of frontier
+                                 (for new comers to understand)                                                   
+Seamless universe
+Scales ranging from meters to entire galaxy
+Gameplay relevant entities like induvidual gun turrets impacting player through to multi-solar system empires
+Time from seconds to years during one game 
+Accelerated time (paused to tens of thousands of times)
+Raw gameplay material not limited by what can be depicted within space/time limits of engine
+Examples of possible gameplay
 
 
 
 
 
+State of design and planning in different art departments
+                                     is this roughly correct?
+Art that is copyright must eventually be removed and is considered placeholder. Final art styles and useability, in future, of art that does not fit a potential style is unknown.
 
-State of design planning in different art departments
+Modelling
+
+Contributions possible, potentially pending: 
+Factions: technically and design wise useful number 
+Assignment of art governance/delegation structures 
+Relationship to story/factions (whether art supports per faction characteristics etc. and if this limits contributions, utilisation of non-fitting art etc.) being determined
+Overall style implications (e.g. gritty frontier look) being established
+
+Procedural modelling
+
+UI
+Contributions potentially pending: 
+same as modelling.
+
+Fiction (Universe/Factions)
+Dependent on a lot of things, manipulation/constraint to serve gameplay and excuses for gameplay mechanics.
 
 
+Music:
 
 
+Dynamic music:
+Basic dynamic music system implemented, extension of this discussed.
+Extension into a system that allows future contributions, as well as refinement of the possible dynamic expression by artists needs consultation with composer(s). 
+
+Content
+Existing contributions (x tracks)
+Classical/movie score/new age forms
+Classical orchestrally textured and synthetic (electronic)
+Pioneer derived themes which should be removed 
+
+
+Contributions possible, but potentially Pending:
+Faction/story specific requirements (leitmotiffs, mood inflection, instrumentation)
+
+
+To do:
+Determine any governance/delegation structures necessary in terms of music and system design.
 
 Types of creative contributions possible currently in various areas
 
+Concepts and descriptions
+
+
+3d Models
+Good 3d models / sets of models could be granted 'will be used' status and story/themes manipulated, within reason
+
+2d art
+
+
+Fiction
+
+Translations
 
 
 
@@ -64,8 +124,23 @@ What it means to be an open source game
 
 Tools of collaboration
 IRC
+Freenode servers
+Almost every opensource project from operating systems to games, a lot of larger (non-profit) mods, even non-profit academic projects use freenode IRC
+Exposure to the general opensource community - source of contributors
+Traditionally, to increase visibility by increasing channel counts IRC users 'idle' a lot of the time, similar to 'online/away' status
+A lot of contributors/interested parties present
+A lot of games have multiple channels for engine dev, modding, general discussion etc. Pioneer will when we are organised, and larger  (I guess?)
+
+Collaboration 
+Responsive, eliminates misconceptions further up dev path and eliminates time wasted
+Real-time when collaborators are present
+Complicated problems, which touch on multiple disciplines and when expertise required (often requiring research/report) is split between people, require group based problem solving
+This is even more so for problems that have no simple single correct solution, require debate (and presentation of research) on philosophy (design, gaming, art)
+Online issue pads 
+Real time, always accessible, presentation/summarisation to supplement IRC problem solving
 
 Github
+fill out please..
 
 Mailing list
 
@@ -94,7 +169,7 @@ A lot of Braben interviews online.
 
 
 Narratives (relevant for procedural missions/story arcs):
-By procedural narrative I mean allowing the player to have some persistent effect on the game world, so everything is absolutely not identical after completing a mission, except for personal stats like money/reputation 
+By procedural narrative (also known as emergent narrative, emergent gameplay) I mean allowing the player to have some persistent effect on the game world, so everything is absolutely not identical after completing a mission, except for personal stats like money/reputation 
 This requires tracking of entities and simulation (of behaviour)
 Procedural mission arcs are missions that affect/create/lead to other missions (and not the scripted completely set-in-stone unreactive arcs with a few alternative path ways that get repetitive as they can be easily recognised). So there are alternatives to one action missions e.g. usual kill/steal/transport fare
 
@@ -178,6 +253,21 @@ We need to get away from the pervasive space-sim mentality that murdering the ri
 Infamy that creates on sight recognition should fade with time, minor elements of reputation might fade much quickly, as well.
 
 Other galaxies and a method of travelling between them.
+This one isn't big enough?
+
+
+John's plans in a rough outline from a while ago:
+Factions:
+Multiple, playing a simple RTS (war, expansion, treaties, and so on) game at highlevel
+Uses cumulative resources from the entire domain for that faction in simple economy model (IIRC)
+Provides conditions for missions to materialise
+
+Convoys:
+Fleets of trade ships using safety in numbers approach against piracy
+
+Actual IRC log might help if anyone has it.
+
+
 
 I'd look at it in terms of narrative empathy.. it helps to have the player's actions and those of a similar profession have a large impact on the world around him, and on the psychological well being of others.
 
@@ -211,7 +301,7 @@ It helps to weave strong motives, philosophical issues about which you wish the 
 Shiny, happy, space entities/empires don't lend themselves towards compelling/dramatic narrative flow.
 Example, star trek ds9 as was discussed a while ago. The cast included, a shape shifter with unknown origins, a klingon raised by humans, former freedom fighter with issues, a symbiont who changed hosts recently etc.
 You can essentially see that there will be 'interesting times' from a description of the entities with good , driving, background/world fiction.
-It's more acceptable to add in extraodinary happenings/effects in the history, which play no part in the course of the actual game, in order to manipulate history for the sake of setting up the world/motivations..e.g. isolation caused by hyperspace accident, alien barrier stopping explorationwithin an arc until now etc.
+It's more acceptable to add in extraodinary happenings/effects in the history, which play no part in the course of the actual game, in order to manipulate history for the sake of setting up the world/motivations..e.g. isolation caused by hyperspace accident, alien barrier stopping exploration within an arc until now etc.
 
 
 
@@ -237,8 +327,9 @@ Conversely people can relate to and reason with things-concepts they know (why m
 
 Realism vs fun
 The free orion people have written down gaming philosophy wrt. realism.
-http://www.freeorion.org/forum/viewtopic.php?p=9652#p9652
+http://www.freeorion.org/forum/vie wtopic.php?p=9652#p9652
 I would argue, given the type of people in dev team/SSC, that recognition of simulated aspects of reality play a large part in enjoyment.
+As would I. (-:  Pioneer is not FreeOrion.
 
                                         
 
