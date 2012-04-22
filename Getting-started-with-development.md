@@ -6,7 +6,7 @@ Pioneer is managed using Git, and is stored here on [Github](http://github.com/)
 
 This will get you on the "master" branch, which is where new code is merged. This is the latest and greatest development and is quite unstable. To build a specific alpha, you need to checkout the appropriate release tag:
 
-`git checkout alpha9`
+`git checkout alpha20`
 
 ## Compiling Pioneer on Windows
 
@@ -41,13 +41,20 @@ These may work on other versions of Ubuntu, and possibly Debian or their derivat
 #### Ubuntu 11.10
 `sudo apt-get install libsigc++-2.0-dev freeglut3-dev libglew1.5-dev libsdl1.2-dev libvorbis-dev libsdl-image1.2-dev dh-autoreconf git libfreetype6-dev`
 
+### Fedora commands to install all the requisite libraries
+
+These might work on other Fedora verisons, and Redhat-based systems.
+
+#### Fedora 16
+
+`yum install libtool libsigc++20-devel mesa-libGL-devel mesa-libGLU-devel glew-devel SDL-devel SDL_image-devel freetype-devel libvorbis-devel libpng-devel gcc-c++`
+
 ### Building it
 
 <pre>
 ./bootstrap
 ./configure
 make
-ln -s ../data ./src/data
 </pre>
 
 Currently Pioneer runs from where it is built, and doesn't require (or work with) '''make install'''. To run it:
