@@ -14,6 +14,7 @@
     * [[Introduction to Mission Scripting]]
     * [[Lua Scripting]] (dev)
     * [[Translations]]
+    * [[Modding]]
     * [[Content]]
         * [[Modelling]]
         * [[Sound Effects]]
