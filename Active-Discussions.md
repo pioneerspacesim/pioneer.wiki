@@ -8,3 +8,4 @@ Design and development discussions occur on IRC and on [piratepad.net](http://pi
 * [[Sysgen and Custom Systems|Discussion.Sysgen and Custom Systems]] ([piratepad](http://piratepad.net/PoS3jdjgYd); note: a big part of this idea was determined to be incompatible with our requirements, so the final conclusion is much closer to the existing structure, just cleaned up and properly isolated)
 * [[FTL Jumps|Discussion.FTL Jumps]] ([pastebin #1](http://pastebin.com/Re20q6rU) [pastebin #2](http://pastebin.com/cuEHctsi))
 * [[Requirements for a GUI system|Discussion.UI Requirements]]
+* Art style ([piratepad](http://piratepad.net/G6XTW4AJj6))
