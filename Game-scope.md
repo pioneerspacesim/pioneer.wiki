@@ -6,8 +6,8 @@ That pretty much sums up the spirit of Pioneer. You are one person in a vast uni
 
 This list is what has generally been agreed on by the current Pioneer devs. It is not set in stone (working code changes everything) but be prepared to make a convincing argument if you want to change any of this.
 
-*
-*
-*
+* 
+* 
+* 
 
 (Ran out of time this week. See #1265. This topic will pretty much be a rehash of that).
