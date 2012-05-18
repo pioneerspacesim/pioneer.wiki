@@ -2,6 +2,7 @@
 * [[Active Discussions]]
 * [[Ideas and Requests]]
 * [[Design]]
+    * [[Game scope]]
     * [[Galaxy Generation and Simulation]]
     * [[Space and Flight Model]]
     * [[Missions and NPC Interaction]]
