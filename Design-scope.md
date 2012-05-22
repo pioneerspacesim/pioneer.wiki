@@ -4,6 +4,8 @@ That pretty much sums up the spirit of Pioneer. You are one person in a vast uni
 
 This is a page of things you should know before you start making things for Pioneer. Its what has generally been agreed on by the current Pioneer devs. It is not set in stone (working code changes everything) but be prepared to make a convincing argument if you want to change any of it.
 
+Note that this applies to the core game only. Its expected that mods can and will do all sorts of things that the engine can support but we consider too difficult to maintain. Epic story arcs are an example.
+
 ## Guidelines for design
 
 * Balance realism and fun. Pioneer is a game, and so needs to be fun. Realism is great but it only if its not boring. If being realistic would be boring then go for fun instead, but try to make it sound plausible.
@@ -30,7 +32,8 @@ A collection of things that we're more-or-less in agreement about.
 
 * Switching a spaceship will not happen frequently (except maybe ditching a cheapo starter ship), so there should be more possibilities for upgrading and customization.
 
-* Ownership: You will not own a starbase or run a colony. You will not own and command a fleet. You might however be able to launch a shuttle or drone from your larger ship so you can go and explore planets.
+* There may be opportunities for "owning" things that aren't directly attached to your ship (eg secondary ships garaged at a starport, or a private "home" base to store things), but these won't have an effect on the game world. You will not own and command a fleet. You will not own an active starbase or run a colony.
+    * You might however be able to launch a shuttle or drone from your larger ship so you can go and explore planets.
 
 * Mining and crafting should be possible. Acquire raw materials and take them somewhere to be refined, etc. It just shouldn't be a large operation that will turn you into a millionaire.
 
