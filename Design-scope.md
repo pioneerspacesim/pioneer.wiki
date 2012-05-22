@@ -32,7 +32,8 @@ A collection of things that we're more-or-less in agreement about.
 
 * Switching a spaceship will not happen frequently (except maybe ditching a cheapo starter ship), so there should be more possibilities for upgrading and customization.
 
-* Ownership: You will not own a starbase or run a colony. You will not own and command a fleet. You might however be able to launch a shuttle or drone from your larger ship so you can go and explore planets.
+* There may be opportunities for "owning" things that aren't directly attached to your ship (eg secondary ships garaged at a starport, or a private "home" base to store things), but these won't have an effect on the game world. You will not own and command a fleet. You will not own an active starbase or run a colony.
+    * You might however be able to launch a shuttle or drone from your larger ship so you can go and explore planets.
 
 * Mining and crafting should be possible. Acquire raw materials and take them somewhere to be refined, etc. It just shouldn't be a large operation that will turn you into a millionaire.
 
