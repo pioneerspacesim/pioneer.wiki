@@ -1,4 +1,5 @@
 * [[Home]]
+* [[FAQ]]
 * [[Active Discussions]]
 * [[Ideas and Requests]]
 * [[Design]]
