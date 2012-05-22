@@ -4,6 +4,8 @@ That pretty much sums up the spirit of Pioneer. You are one person in a vast uni
 
 This is a page of things you should know before you start making things for Pioneer. Its what has generally been agreed on by the current Pioneer devs. It is not set in stone (working code changes everything) but be prepared to make a convincing argument if you want to change any of it.
 
+Note that this applies to the core game only. Its expected that mods can and will do all sorts of things that the engine can support but we consider too difficult to maintain. Epic story arcs are an example.
+
 ## Guidelines for design
 
 * Balance realism and fun. Pioneer is a game, and so needs to be fun. Realism is great but it only if its not boring. If being realistic would be boring then go for fun instead, but try to make it sound plausible.
