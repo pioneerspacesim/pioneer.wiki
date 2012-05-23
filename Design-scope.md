@@ -8,7 +8,7 @@ Note that this applies to the core game only. Its expected that mods can and wil
 
 ## Guidelines for design
 
-* Balance realism and fun. Pioneer is a game, and so needs to be fun. Realism is great but it only if its not boring. If being realistic would be boring then go for fun instead, but try to make it sound plausible.
+* Balance realism and fun. Pioneer is a game, and so needs to be fun. Realism is great but only if its not boring. If being realistic would be boring then go for fun instead, but try to make it sound plausible.
 
 * Generate content. We don't have the resources to fill even a tiny corner of the universe with interesting things. Instead, if you can, write code to generate story, missions, planets, etc.
 
