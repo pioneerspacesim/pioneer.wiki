@@ -23,3 +23,6 @@ The heaviest part of the game is planetary terrain generation. Turn down the "De
 
 ## The game is frozen after loading a save
 It's just paused :)
+
+## I've enabled anti-aliasing in the config file, but it does not work
+Make sure the AA settings are not overridden by your graphics card settings, on NVidia AA should be set to "application controlled" mode.
