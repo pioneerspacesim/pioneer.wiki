@@ -13,8 +13,9 @@ If you cannot start the game at all, edit the configuration file and change valu
 The game has a deadzone setting, but it is only accessible through the configuration file. Open config.ini and raise the JoystickDeadzone value.
 
 ## Where is the configuration file?
-On Windows, it is found under My Documents/Pioneer/.
-On Linux, it is found under ~/.pioneer.
+On Windows, config.ini is found under My Documents/Pioneer/.
+
+On Linux, it is found under /home/your_username/.pioneer.
 
 ## I'm getting poor performance
 The heaviest part of the game is planetary terrain generation. Turn down the "Detail distance" and "Fractal detail" settings, they have the most impact for performance.
