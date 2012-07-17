@@ -7,6 +7,7 @@ Your graphics card should support at least OpenGL 1.5 to run Pioneer in Legacy (
 ## I'm getting graphical issues, such as wrong textures on the intro screen
 Try turning off "Use shaders" in the options screen. Try updating your drivers.
 
+## The game freezes at the intro screen
 If you cannot start the game at all, edit the configuration file and change value DisableShaders to 1.
 
 ## My joystick is "drifting"
