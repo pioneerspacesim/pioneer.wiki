@@ -24,3 +24,6 @@ While the game is still in alpha, this cannot be guaranteed. The situation will 
 
 ### Where is star system X from Frontier? Can I buy ship Y?
 Pioneer is not an exact clone of Frontier. You will have to figure out new trade routes!
+
+### How do I take screenshots?
+Ctrl+Printscreen saves .png files in the same directory where the game .ini and savegames are.
