@@ -1,3 +1,5 @@
+This page is moved to: http://pioneerwiki.com/wiki/Design_Scope
+
 ## Pioneer: A game of lonely space adventure
 
 That pretty much sums up the spirit of Pioneer. You are one person in a vast universe that does not care about you. The day-to-day happenings of the universe will continue regardless of your presence of absence. At best, you can hope to influence the course of events somewhat.
