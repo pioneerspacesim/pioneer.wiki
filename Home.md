@@ -1,4 +1,6 @@
-Pioneer is some kind of game thing.
+## Please go to http://pioneerwiki.com for the new wiki!
+
+This is the old wiki.
 
 **Note: All contributions must be compatible with the [GPLv3](http://www.gnu.org/licenses/gpl.html) license.**
 
