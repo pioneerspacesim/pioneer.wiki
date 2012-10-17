@@ -1,1 +1,0 @@
-* [Design process](Design-process) - how to design things for Pioneer
