@@ -1,1 +1,1 @@
-## Please go to http://pioneerwiki.com for the new wiki!
+## Please go to https://wiki.pioneerspacesim.net/ for the new wiki!
